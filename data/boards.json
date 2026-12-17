@@ -2466,7 +2466,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.791Z",
-      "updatedAt": "2026-12-17T02:26:18.791Z"
+      "updatedAt": "2026-12-17T06:17:41.321Z"
     },
     {
       "id": "8",
@@ -2475,7 +2475,7 @@
       "date": "2026-12-17",
       "summary": "8月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品96款",
+        "收录产品95款",
         "测试 / 微小上榜 / IOS上榜 / 上线 / IOS/微小同时上榜 / 招募",
         "8个平台",
         "重点产品1款"
@@ -3507,35 +3507,6 @@
           "rank": 35
         },
         {
-          "id": "recvrSxeZEprGq",
-          "name": "剑侠情缘：重逢",
-          "genre": "MMORPG",
-          "topic": "武侠",
-          "platform": "APP",
-          "developer": "金山世游",
-          "publisher": "虎牙",
-          "sourceText": "虎牙代理的剑侠IP怀旧向竖屏轻MMO，复刻剑侠世界门派、家族/PVP体系，通过挂机+小程序化降低操作门槛，核心还是吃老剑侠用户回流，8月6APK测试，",
-          "icon": "feishu-assets/recvrSxeZEprGq-icon-1.png?v=1785945600000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvrSxeZEprGq-icon-1.png?v=1785945600000",
-          "status": "测试",
-          "month": "8月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-08-06",
-          "firstTestTime": "2026-08-06",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:17:32.862Z",
-          "updatedAt": "",
-          "rank": 36
-        },
-        {
           "id": "recvoh15hIvdwc",
           "name": "解忧梦幻岛",
           "genre": "模拟经营",
@@ -3562,7 +3533,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:53.363Z",
           "updatedAt": "",
-          "rank": 37
+          "rank": 36
         },
         {
           "id": "recvpl1mYFavhb",
@@ -3593,7 +3564,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:13.758Z",
           "updatedAt": "",
-          "rank": 38
+          "rank": 37
         },
         {
           "id": "recvqxHvcGMt58",
@@ -3622,7 +3593,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:17.294Z",
           "updatedAt": "",
-          "rank": 39
+          "rank": 38
         },
         {
           "id": "recvtQh2XbPYMJ",
@@ -3651,7 +3622,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:14.280Z",
           "updatedAt": "",
-          "rank": 40
+          "rank": 39
         },
         {
           "id": "recvthcf8VURQb",
@@ -3680,7 +3651,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:21.427Z",
           "updatedAt": "",
-          "rank": 41
+          "rank": 40
         },
         {
           "id": "recvti4I80RZj4",
@@ -3709,7 +3680,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:47.201Z",
           "updatedAt": "",
-          "rank": 42
+          "rank": 41
         },
         {
           "id": "recvrSW3WDRkb0",
@@ -3738,7 +3709,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:36.327Z",
           "updatedAt": "",
-          "rank": 43
+          "rank": 42
         },
         {
           "id": "recvswc7G9Copn",
@@ -3767,7 +3738,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:53.743Z",
           "updatedAt": "",
-          "rank": 44
+          "rank": 43
         },
         {
           "id": "recvti54mzAAXb",
@@ -3796,7 +3767,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:48.787Z",
           "updatedAt": "",
-          "rank": 45
+          "rank": 44
         },
         {
           "id": "recvtb1tGDSpRf",
@@ -3825,7 +3796,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:05.029Z",
           "updatedAt": "",
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "recvq9Opz2rhEf",
@@ -3854,7 +3825,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:42.588Z",
           "updatedAt": "",
-          "rank": 47
+          "rank": 46
         },
         {
           "id": "recvsggVFTDdrn",
@@ -3883,7 +3854,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:42.907Z",
           "updatedAt": "",
-          "rank": 48
+          "rank": 47
         },
         {
           "id": "recviOc462XGwv",
@@ -3914,7 +3885,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:06:52.279Z",
           "updatedAt": "",
-          "rank": 49
+          "rank": 48
         },
         {
           "id": "recvthXCo6QLgA",
@@ -3943,7 +3914,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:38.766Z",
           "updatedAt": "",
-          "rank": 50
+          "rank": 49
         },
         {
           "id": "recvrilYVxdZEO",
@@ -3972,7 +3943,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:38.939Z",
           "updatedAt": "",
-          "rank": 51
+          "rank": 50
         },
         {
           "id": "recvtb3QIwQSia",
@@ -4001,7 +3972,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:07.111Z",
           "updatedAt": "",
-          "rank": 52
+          "rank": 51
         },
         {
           "id": "recvttvgGoE2b3",
@@ -4030,7 +4001,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:51.999Z",
           "updatedAt": "",
-          "rank": 53
+          "rank": 52
         },
         {
           "id": "recvtcMY8Zz7Py",
@@ -4059,7 +4030,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:18.159Z",
           "updatedAt": "",
-          "rank": 54
+          "rank": 53
         },
         {
           "id": "recvlggqzVawC7",
@@ -4088,7 +4059,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:07.448Z",
           "updatedAt": "",
-          "rank": 55
+          "rank": 54
         },
         {
           "id": "recvqxrxvRX2AI",
@@ -4117,7 +4088,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:01.324Z",
           "updatedAt": "",
-          "rank": 56
+          "rank": 55
         },
         {
           "id": "recvtb8QUe1sfI",
@@ -4146,7 +4117,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:10.571Z",
           "updatedAt": "",
-          "rank": 57
+          "rank": 56
         },
         {
           "id": "recvtPXipkPQP6",
@@ -4175,7 +4146,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:02.925Z",
           "updatedAt": "",
-          "rank": 58
+          "rank": 57
         },
         {
           "id": "recvneXPqEWGSt",
@@ -4204,7 +4175,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:47.056Z",
           "updatedAt": "",
-          "rank": 59
+          "rank": 58
         },
         {
           "id": "recvpSLDI9ZeLR",
@@ -4233,7 +4204,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:22.159Z",
           "updatedAt": "",
-          "rank": 60
+          "rank": 59
         },
         {
           "id": "recvtQbPPFxgXQ",
@@ -4262,7 +4233,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:08.042Z",
           "updatedAt": "",
-          "rank": 61
+          "rank": 60
         },
         {
           "id": "recvlgENTqMwjU",
@@ -4291,7 +4262,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:16.989Z",
           "updatedAt": "",
-          "rank": 62
+          "rank": 61
         },
         {
           "id": "recvtcNb5Ew0fI",
@@ -4320,7 +4291,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:19.849Z",
           "updatedAt": "",
-          "rank": 63
+          "rank": 62
         },
         {
           "id": "recvneyZMq33Qm",
@@ -4349,7 +4320,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:33.761Z",
           "updatedAt": "",
-          "rank": 64
+          "rank": 63
         },
         {
           "id": "recvritswGP21v",
@@ -4378,7 +4349,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:45.446Z",
           "updatedAt": "",
-          "rank": 65
+          "rank": 64
         },
         {
           "id": "recvsw7k7NcYwx",
@@ -4407,7 +4378,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:50.282Z",
           "updatedAt": "",
-          "rank": 66
+          "rank": 65
         },
         {
           "id": "recvsfIdR3TuLa",
@@ -4436,7 +4407,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:39.117Z",
           "updatedAt": "",
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "recvtQdEtWBq4j",
@@ -4465,7 +4436,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:11.282Z",
           "updatedAt": "",
-          "rank": 68
+          "rank": 67
         },
         {
           "id": "recvrSqe9eHavO",
@@ -4494,7 +4465,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:25.895Z",
           "updatedAt": "",
-          "rank": 69
+          "rank": 68
         },
         {
           "id": "recvtcBLoUuwSV",
@@ -4523,7 +4494,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:15.833Z",
           "updatedAt": "",
-          "rank": 70
+          "rank": 69
         },
         {
           "id": "recvjibPoXHym1",
@@ -4554,7 +4525,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:53.905Z",
           "updatedAt": "",
-          "rank": 71
+          "rank": 70
         },
         {
           "id": "recvq9QlfH4S94",
@@ -4583,7 +4554,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:47.257Z",
           "updatedAt": "",
-          "rank": 72
+          "rank": 71
         },
         {
           "id": "recviOUc7V7Ra7",
@@ -4612,7 +4583,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:20.622Z",
           "updatedAt": "",
-          "rank": 73
+          "rank": 72
         },
         {
           "id": "recvq9QhCS2QAQ",
@@ -4641,7 +4612,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:45.430Z",
           "updatedAt": "",
-          "rank": 74
+          "rank": 73
         },
         {
           "id": "recvhYHtu6rARy",
@@ -4672,7 +4643,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:05:41.885Z",
           "updatedAt": "",
-          "rank": 75
+          "rank": 74
         },
         {
           "id": "recvqyaLiCRm0L",
@@ -4681,7 +4652,7 @@
           "topic": "卡通",
           "platform": "APP",
           "developer": "上海剑圣",
-          "publisher": "上海剑圣",
+          "publisher": "9377",
           "sourceText": "塔防产品，最早对标僵尸like，现改为蔚蓝，测了很久",
           "icon": "feishu-assets/recvqyaLiCRm0L-icon-1.png?v=1787587200000",
           "screenshots": [],
@@ -4701,7 +4672,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:25.087Z",
           "updatedAt": "",
-          "rank": 76
+          "rank": 75
         },
         {
           "id": "recvrdLcWLbGIk",
@@ -4730,7 +4701,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:34.613Z",
           "updatedAt": "",
-          "rank": 77
+          "rank": 76
         },
         {
           "id": "recvrRxusdeXd4",
@@ -4759,7 +4730,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:19.047Z",
           "updatedAt": "",
-          "rank": 78
+          "rank": 77
         },
         {
           "id": "recvrSjrPH0J3J",
@@ -4788,7 +4759,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:22.535Z",
           "updatedAt": "",
-          "rank": 79
+          "rank": 78
         },
         {
           "id": "recvu8npmi8ZMZ",
@@ -4817,7 +4788,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:17.287Z",
           "updatedAt": "",
-          "rank": 80
+          "rank": 79
         },
         {
           "id": "recvpfiQO8aKd3",
@@ -4846,7 +4817,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:06.338Z",
           "updatedAt": "",
-          "rank": 81
+          "rank": 80
         },
         {
           "id": "recvsxOL5Q0YYJ",
@@ -4875,7 +4846,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:56.612Z",
           "updatedAt": "",
-          "rank": 82
+          "rank": 81
         },
         {
           "id": "recvvbvlnkSFa7",
@@ -4904,7 +4875,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:20:09.886Z",
           "updatedAt": "",
-          "rank": 83
+          "rank": 82
         },
         {
           "id": "recvsgh23QOtgJ",
@@ -4933,7 +4904,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:44.862Z",
           "updatedAt": "",
-          "rank": 84
+          "rank": 83
         },
         {
           "id": "recvthYjGBNHZT",
@@ -4962,7 +4933,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:40.776Z",
           "updatedAt": "",
-          "rank": 85
+          "rank": 84
         },
         {
           "id": "recvrSvZUEU5HE",
@@ -4991,7 +4962,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:29.457Z",
           "updatedAt": "",
-          "rank": 86
+          "rank": 85
         },
         {
           "id": "recvoQ8vF193Y8",
@@ -5020,7 +4991,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:38.090Z",
           "updatedAt": "",
-          "rank": 87
+          "rank": 86
         },
         {
           "id": "recvsgisqnRMN6",
@@ -5049,7 +5020,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:46.305Z",
           "updatedAt": "",
-          "rank": 88
+          "rank": 87
         },
         {
           "id": "recvtQg8wltcp7",
@@ -5078,7 +5049,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:12.637Z",
           "updatedAt": "",
-          "rank": 89
+          "rank": 88
         },
         {
           "id": "recvtQ8TJsgCoI",
@@ -5107,7 +5078,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:06.428Z",
           "updatedAt": "",
-          "rank": 90
+          "rank": 89
         },
         {
           "id": "recvsw5ImV7Et4",
@@ -5136,7 +5107,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:48.319Z",
           "updatedAt": "",
-          "rank": 91
+          "rank": 90
         },
         {
           "id": "recvoQ5kvUf8EO",
@@ -5165,7 +5136,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:35.075Z",
           "updatedAt": "",
-          "rank": 92
+          "rank": 91
         },
         {
           "id": "recvqxFFcqn7nZ",
@@ -5194,7 +5165,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:15.856Z",
           "updatedAt": "",
-          "rank": 93
+          "rank": 92
         },
         {
           "id": "recvrSwGO30Eh5",
@@ -5223,7 +5194,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:30.835Z",
           "updatedAt": "",
-          "rank": 94
+          "rank": 93
         },
         {
           "id": "recvsDmhDWITSg",
@@ -5252,7 +5223,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:03.201Z",
           "updatedAt": "",
-          "rank": 95
+          "rank": 94
         },
         {
           "id": "recvlxelvsk3Ia",
@@ -5281,11 +5252,11 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:07.840Z",
           "updatedAt": "",
-          "rank": 96
+          "rank": 95
         }
       ],
       "createdAt": "2026-12-17T02:26:18.792Z",
-      "updatedAt": "2026-12-17T02:26:18.792Z"
+      "updatedAt": "2026-12-17T06:17:41.322Z"
     },
     {
       "id": "7",
@@ -5294,8 +5265,8 @@
       "date": "2026-12-17",
       "summary": "7月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品85款",
-        "微小上榜 / 测试 / 上线 / IOS上榜 / 招募",
+        "收录产品81款",
+        "微小上榜 / 上线 / 测试 / IOS上榜 / 招募",
         "8个平台",
         "重点产品1款"
       ],
@@ -6060,38 +6031,6 @@
           "rank": 26
         },
         {
-          "id": "recvhXvKELIEIa",
-          "name": "集合！浆果镇",
-          "genre": "派对游戏",
-          "topic": "二次元生活模拟",
-          "platform": "APP",
-          "developer": "沐瞳广州",
-          "publisher": "朝夕光年",
-          "sourceText": "二次元生活模拟+社交RP产品，朝夕光年发行、Lumi Studio开发，TapTap当前9.2分/73评，广州的团队在做，4月发布预约，7月3发布招募测试，7月23首轮测试",
-          "icon": "feishu-assets/recvhXvKELIEIa-icon-1.png?v=1784736000000",
-          "screenshots": [
-            "feishu-assets/recvhXvKELIEIa-shot-1.png?v=1784736000000",
-            "feishu-assets/recvhXvKELIEIa-shot-2.png?v=1784736000000"
-          ],
-          "cover": "feishu-assets/recvhXvKELIEIa-icon-1.png?v=1784736000000",
-          "status": "测试",
-          "month": "7月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-07-23",
-          "firstTestTime": "2026-07-23",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:04:32.683Z",
-          "updatedAt": "",
-          "rank": 27
-        },
-        {
           "id": "recvqxCy0YIAOL",
           "name": "开心糖果屋",
           "genre": "二合",
@@ -6118,7 +6057,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:12.557Z",
           "updatedAt": "",
-          "rank": 28
+          "rank": 27
         },
         {
           "id": "recvvUYsppnx6s",
@@ -6147,7 +6086,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:20:56.383Z",
           "updatedAt": "",
-          "rank": 29
+          "rank": 28
         },
         {
           "id": "recvpeL3pwRp9K",
@@ -6176,7 +6115,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:01.648Z",
           "updatedAt": "",
-          "rank": 30
+          "rank": 29
         },
         {
           "id": "recvoK4MocsDYL",
@@ -6205,7 +6144,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:32.039Z",
           "updatedAt": "",
-          "rank": 31
+          "rank": 30
         },
         {
           "id": "recvqxqACTc2CN",
@@ -6234,7 +6173,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:59.678Z",
           "updatedAt": "",
-          "rank": 32
+          "rank": 31
         },
         {
           "id": "recvoA2gwRldiC",
@@ -6265,7 +6204,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:26.173Z",
           "updatedAt": "",
-          "rank": 33
+          "rank": 32
         },
         {
           "id": "recvqxyu4wnVBH",
@@ -6294,7 +6233,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:09.749Z",
           "updatedAt": "",
-          "rank": 34
+          "rank": 33
         },
         {
           "id": "recvpZHSj98fZJ",
@@ -6323,7 +6262,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:41.045Z",
           "updatedAt": "",
-          "rank": 35
+          "rank": 34
         },
         {
           "id": "recvoA0Xys44x0",
@@ -6352,7 +6291,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:22.558Z",
           "updatedAt": "",
-          "rank": 36
+          "rank": 35
         },
         {
           "id": "recvqydz2zvSFQ",
@@ -6381,7 +6320,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:31.015Z",
           "updatedAt": "",
-          "rank": 37
+          "rank": 36
         },
         {
           "id": "recvpSAP2wLLYY",
@@ -6410,7 +6349,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:14.780Z",
           "updatedAt": "",
-          "rank": 38
+          "rank": 37
         },
         {
           "id": "recvozxIjJsAss",
@@ -6439,7 +6378,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:10.216Z",
           "updatedAt": "",
-          "rank": 39
+          "rank": 38
         },
         {
           "id": "recvpeId5vS8Kx",
@@ -6468,7 +6407,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:00.173Z",
           "updatedAt": "",
-          "rank": 40
+          "rank": 39
         },
         {
           "id": "recvoQ8IiwjrWU",
@@ -6497,7 +6436,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:39.941Z",
           "updatedAt": "",
-          "rank": 41
+          "rank": 40
         },
         {
           "id": "recvrjItKfjkNs",
@@ -6526,7 +6465,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:11.613Z",
           "updatedAt": "",
-          "rank": 42
+          "rank": 41
         },
         {
           "id": "recvoRvg3FoILr",
@@ -6555,7 +6494,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:41.703Z",
           "updatedAt": "",
-          "rank": 43
+          "rank": 42
         },
         {
           "id": "recvmFHnK7XIRe",
@@ -6584,36 +6523,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:14.169Z",
           "updatedAt": "",
-          "rank": 44
-        },
-        {
-          "id": "recvo5mCnlGrGJ",
-          "name": "山海奇旅",
-          "genre": "模拟经营",
-          "topic": "治愈",
-          "platform": "APP",
-          "developer": "网易",
-          "publisher": "网易",
-          "sourceText": "种田休闲，网易的生活模拟项目，招募中，核心玩法大概率是家园建造 + 种田钓鱼 + 收集动物/异兽 + 岛屿探索 + 多人轻社交，6月25招募，7月24限量测试，第一次测；",
-          "icon": "feishu-assets/recvo5mCnlGrGJ-icon-1.png?v=1784822400000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvo5mCnlGrGJ-icon-1.png?v=1784822400000",
-          "status": "测试",
-          "month": "7月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-07-24",
-          "firstTestTime": "2025-04-02",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:12:21.638Z",
-          "updatedAt": "",
-          "rank": 45
+          "rank": 43
         },
         {
           "id": "recvpeE4iVL8fK",
@@ -6642,7 +6552,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:54.702Z",
           "updatedAt": "",
-          "rank": 46
+          "rank": 44
         },
         {
           "id": "recvrjovLGzTiE",
@@ -6671,7 +6581,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:58.497Z",
           "updatedAt": "",
-          "rank": 47
+          "rank": 45
         },
         {
           "id": "recvneTvpLQZX5",
@@ -6700,7 +6610,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:43.831Z",
           "updatedAt": "",
-          "rank": 48
+          "rank": 46
         },
         {
           "id": "recvpTkWjtKsgF",
@@ -6729,7 +6639,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:31.755Z",
           "updatedAt": "",
-          "rank": 49
+          "rank": 47
         },
         {
           "id": "recvozSGWJLyac",
@@ -6758,7 +6668,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:16.728Z",
           "updatedAt": "",
-          "rank": 50
+          "rank": 48
         },
         {
           "id": "recviOHPUosePa",
@@ -6787,7 +6697,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:08.197Z",
           "updatedAt": "",
-          "rank": 51
+          "rank": 49
         },
         {
           "id": "recvpdSgbE3FOT",
@@ -6816,7 +6726,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:46.813Z",
           "updatedAt": "",
-          "rank": 52
+          "rank": 50
         },
         {
           "id": "recvqfCDL71Qpw",
@@ -6845,7 +6755,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:55.190Z",
           "updatedAt": "",
-          "rank": 53
+          "rank": 51
         },
         {
           "id": "recviOGCJlZAeI",
@@ -6876,7 +6786,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:02.091Z",
           "updatedAt": "",
-          "rank": 54
+          "rank": 52
         },
         {
           "id": "recvq9USsYQT5D",
@@ -6905,7 +6815,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:51.972Z",
           "updatedAt": "",
-          "rank": 55
+          "rank": 53
         },
         {
           "id": "recvpTdTYJaeCB",
@@ -6934,7 +6844,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:25.924Z",
           "updatedAt": "",
-          "rank": 56
+          "rank": 54
         },
         {
           "id": "recvo5li9519hV",
@@ -6963,7 +6873,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:19.971Z",
           "updatedAt": "",
-          "rank": 57
+          "rank": 55
         },
         {
           "id": "recvpfem17tnqx",
@@ -6992,7 +6902,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:04.731Z",
           "updatedAt": "",
-          "rank": 58
+          "rank": 56
         },
         {
           "id": "recvrdQ2rW8jwb",
@@ -7021,7 +6931,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:36.180Z",
           "updatedAt": "",
-          "rank": 59
+          "rank": 57
         },
         {
           "id": "recvo6yhYawECC",
@@ -7050,7 +6960,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:49.413Z",
           "updatedAt": "",
-          "rank": 60
+          "rank": 58
         },
         {
           "id": "recvozUQJtCCZC",
@@ -7079,7 +6989,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:18.389Z",
           "updatedAt": "",
-          "rank": 61
+          "rank": 59
         },
         {
           "id": "rec27gFuTu5sLA",
@@ -7112,7 +7022,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:03:29.635Z",
           "updatedAt": "",
-          "rank": 62
+          "rank": 60
         },
         {
           "id": "recvpeEUnK2zTw",
@@ -7141,7 +7051,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:57.311Z",
           "updatedAt": "",
-          "rank": 63
+          "rank": 61
         },
         {
           "id": "recvpSDgfxEOtZ",
@@ -7170,7 +7080,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:17.697Z",
           "updatedAt": "",
-          "rank": 64
+          "rank": 62
         },
         {
           "id": "recvqybwxDxIRo",
@@ -7199,7 +7109,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:29.596Z",
           "updatedAt": "",
-          "rank": 65
+          "rank": 63
         },
         {
           "id": "recvq9UTKGXggX",
@@ -7228,7 +7138,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:53.528Z",
           "updatedAt": "",
-          "rank": 66
+          "rank": 64
         },
         {
           "id": "recvpeEuVkM2mv",
@@ -7257,7 +7167,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:56.068Z",
           "updatedAt": "",
-          "rank": 67
+          "rank": 65
         },
         {
           "id": "recviNOIwudTg3",
@@ -7288,7 +7198,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:06:35.288Z",
           "updatedAt": "",
-          "rank": 68
+          "rank": 66
         },
         {
           "id": "recvpeBt7ACikY",
@@ -7317,7 +7227,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:51.391Z",
           "updatedAt": "",
-          "rank": 69
+          "rank": 67
         },
         {
           "id": "recvrdR3KWUdSJ",
@@ -7346,7 +7256,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:37.581Z",
           "updatedAt": "",
-          "rank": 70
+          "rank": 68
         },
         {
           "id": "recvpTcMTC8fBg",
@@ -7375,7 +7285,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:24.122Z",
           "updatedAt": "",
-          "rank": 71
+          "rank": 69
         },
         {
           "id": "recvoh2ON0OTUg",
@@ -7404,7 +7314,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:55.049Z",
           "updatedAt": "",
-          "rank": 72
+          "rank": 70
         },
         {
           "id": "recvrjFVxwzqDR",
@@ -7433,7 +7343,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:08.633Z",
           "updatedAt": "",
-          "rank": 73
+          "rank": 71
         },
         {
           "id": "recvpTeKRfCdAo",
@@ -7462,7 +7372,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:28.942Z",
           "updatedAt": "",
-          "rank": 74
+          "rank": 72
         },
         {
           "id": "recvjibPoXOjuU",
@@ -7491,7 +7401,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:43.924Z",
           "updatedAt": "",
-          "rank": 75
+          "rank": 73
         },
         {
           "id": "recvq9THh34zfQ",
@@ -7520,7 +7430,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:50.413Z",
           "updatedAt": "",
-          "rank": 76
+          "rank": 74
         },
         {
           "id": "recvpex368Czqc",
@@ -7549,7 +7459,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:48.545Z",
           "updatedAt": "",
-          "rank": 77
+          "rank": 75
         },
         {
           "id": "recvlsmla6hibU",
@@ -7578,7 +7488,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:47.682Z",
           "updatedAt": "",
-          "rank": 78
+          "rank": 76
         },
         {
           "id": "recvozy9yJmh8A",
@@ -7607,36 +7517,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:11.749Z",
           "updatedAt": "",
-          "rank": 79
-        },
-        {
-          "id": "recvlsmklGjVw5",
-          "name": "追逐卡蕾多",
-          "genre": "RPG",
-          "topic": "二次元",
-          "platform": "APP",
-          "developer": "腾讯旗下 Fizzglee Studio",
-          "publisher": "腾讯",
-          "sourceText": "腾讯自研二游，研发为腾讯旗下 Fizzglee Studio / 飞驰蛤蜊工作室，主打机车 × 美少女的3D二次元心跳RPG，优先在海外招募测，版号下了回国内测，5月版号下了，7月16国内首测",
-          "icon": "feishu-assets/recvlsmklGjVw5-icon-1.png?v=1784131200000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvlsmklGjVw5-icon-1.png?v=1784131200000",
-          "status": "测试",
-          "month": "7月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-07-16",
-          "firstTestTime": "2025-09-11",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:10:43.192Z",
-          "updatedAt": "",
-          "rank": 80
+          "rank": 77
         },
         {
           "id": "recvhY2uOFwFyP",
@@ -7669,7 +7550,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:04:58.591Z",
           "updatedAt": "",
-          "rank": 81
+          "rank": 78
         },
         {
           "id": "recvqy93SbJmzl",
@@ -7698,7 +7579,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:22.050Z",
           "updatedAt": "",
-          "rank": 82
+          "rank": 79
         },
         {
           "id": "recvoA6Z1uaKDf",
@@ -7727,36 +7608,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:29.056Z",
           "updatedAt": "",
-          "rank": 83
-        },
-        {
-          "id": "recvqyaTgCLSiZ",
-          "name": "Shelter Days: Survival",
-          "genre": "SLG",
-          "topic": "卡通",
-          "platform": "APP",
-          "developer": "易娱",
-          "publisher": "37games",
-          "sourceText": "瘟疫的换皮，改成丧尸，在T1国家测试",
-          "icon": "feishu-assets/recvqyaTgCLSiZ-icon-1.png?v=1784131200000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvqyaTgCLSiZ-icon-1.png?v=1784131200000",
-          "status": "测试",
-          "month": "7月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-07-16",
-          "firstTestTime": "2026-07-16",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:16:26.728Z",
-          "updatedAt": "",
-          "rank": 84
+          "rank": 80
         },
         {
           "id": "recvqy9aX7QSZu",
@@ -7785,11 +7637,11 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:23.519Z",
           "updatedAt": "",
-          "rank": 85
+          "rank": 81
         }
       ],
       "createdAt": "2026-12-17T02:26:18.793Z",
-      "updatedAt": "2026-12-17T02:26:18.793Z"
+      "updatedAt": "2026-12-17T06:17:41.322Z"
     },
     {
       "id": "6",
@@ -7798,7 +7650,7 @@
       "date": "2026-12-17",
       "summary": "6月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品68款",
+        "收录产品67款",
         "IOS上榜 / 微小上榜 / 测试 / 上线",
         "8个平台",
         "重点产品2款"
@@ -7864,35 +7716,6 @@
           "rank": 2
         },
         {
-          "id": "recvo5jJOY2eap",
-          "name": "白银之城",
-          "genre": "开放世界",
-          "topic": "二次元",
-          "platform": "APP",
-          "developer": "上海乐元素",
-          "publisher": "乐元素",
-          "sourceText": "乐元素自研的侦探推理主题大世界动作冒险RPG",
-          "icon": "feishu-assets/recvo5jJOY2eap-icon-1.png?v=1782316800000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvo5jJOY2eap-icon-1.png?v=1782316800000",
-          "status": "测试",
-          "month": "6月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-06-25",
-          "firstTestTime": "2025-05-13",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:12:18.162Z",
-          "updatedAt": "",
-          "rank": 3
-        },
-        {
           "id": "recvo5yTaAx0Yu",
           "name": "不服来通关",
           "genre": "塔防",
@@ -7919,7 +7742,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:44.738Z",
           "updatedAt": "",
-          "rank": 4
+          "rank": 3
         },
         {
           "id": "recvmBM8yZaUb4",
@@ -7948,7 +7771,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:11.046Z",
           "updatedAt": "",
-          "rank": 5
+          "rank": 4
         },
         {
           "id": "recvnez1lnfC9h",
@@ -7977,7 +7800,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:35.274Z",
           "updatedAt": "",
-          "rank": 6
+          "rank": 5
         },
         {
           "id": "recvneYIbObv1U",
@@ -8006,7 +7829,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:48.850Z",
           "updatedAt": "",
-          "rank": 7
+          "rank": 6
         },
         {
           "id": "recvo6yhHBRMVu",
@@ -8035,7 +7858,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:48.035Z",
           "updatedAt": "",
-          "rank": 8
+          "rank": 7
         },
         {
           "id": "recvo5yTvXtyVR",
@@ -8064,7 +7887,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:46.554Z",
           "updatedAt": "",
-          "rank": 9
+          "rank": 8
         },
         {
           "id": "recvnfRmZP21nS",
@@ -8093,7 +7916,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:06.634Z",
           "updatedAt": "",
-          "rank": 10
+          "rank": 9
         },
         {
           "id": "recvnfvb9WsYlE",
@@ -8122,7 +7945,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:56.522Z",
           "updatedAt": "",
-          "rank": 11
+          "rank": 10
         },
         {
           "id": "recvlslgWdmdFn",
@@ -8151,7 +7974,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:38.344Z",
           "updatedAt": "",
-          "rank": 12
+          "rank": 11
         },
         {
           "id": "recvlxehAWI83A",
@@ -8180,7 +8003,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:05.747Z",
           "updatedAt": "",
-          "rank": 13
+          "rank": 12
         },
         {
           "id": "recvlsmlqIqEMd",
@@ -8209,7 +8032,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:49.253Z",
           "updatedAt": "",
-          "rank": 14
+          "rank": 13
         },
         {
           "id": "recvneKz4LiWMk",
@@ -8241,7 +8064,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:42.295Z",
           "updatedAt": "",
-          "rank": 15
+          "rank": 14
         },
         {
           "id": "recvlg1m2THO2K",
@@ -8270,7 +8093,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:48.423Z",
           "updatedAt": "",
-          "rank": 16
+          "rank": 15
         },
         {
           "id": "recvlrzY9cUckf",
@@ -8299,7 +8122,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:27.446Z",
           "updatedAt": "",
-          "rank": 17
+          "rank": 16
         },
         {
           "id": "recvnf25zr3yvB",
@@ -8328,7 +8151,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:53.615Z",
           "updatedAt": "",
-          "rank": 18
+          "rank": 17
         },
         {
           "id": "recvlsmkXIgTml",
@@ -8357,7 +8180,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:46.180Z",
           "updatedAt": "",
-          "rank": 19
+          "rank": 18
         },
         {
           "id": "recvnf1gSRZChJ",
@@ -8386,7 +8209,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:52.077Z",
           "updatedAt": "",
-          "rank": 20
+          "rank": 19
         },
         {
           "id": "recviOIDjSpdF1",
@@ -8415,7 +8238,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:09.607Z",
           "updatedAt": "",
-          "rank": 21
+          "rank": 20
         },
         {
           "id": "recvnf2bK0JIjz",
@@ -8444,7 +8267,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:55.107Z",
           "updatedAt": "",
-          "rank": 22
+          "rank": 21
         },
         {
           "id": "recvo5s3Zs8xTH",
@@ -8473,7 +8296,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:28.921Z",
           "updatedAt": "",
-          "rank": 23
+          "rank": 22
         },
         {
           "id": "recvo5uIRMzuyo",
@@ -8502,7 +8325,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:35.368Z",
           "updatedAt": "",
-          "rank": 24
+          "rank": 23
         },
         {
           "id": "recvlg4fMotiKM",
@@ -8531,7 +8354,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:53.108Z",
           "updatedAt": "",
-          "rank": 25
+          "rank": 24
         },
         {
           "id": "recvlsmk1aarv2",
@@ -8560,7 +8383,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:41.323Z",
           "updatedAt": "",
-          "rank": 26
+          "rank": 25
         },
         {
           "id": "recvo5vOOhfywg",
@@ -8589,7 +8412,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:36.822Z",
           "updatedAt": "",
-          "rank": 27
+          "rank": 26
         },
         {
           "id": "recvnfvWmwf6au",
@@ -8618,7 +8441,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:58.162Z",
           "updatedAt": "",
-          "rank": 28
+          "rank": 27
         },
         {
           "id": "recvlsmmBfqAjc",
@@ -8647,7 +8470,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:57.988Z",
           "updatedAt": "",
-          "rank": 29
+          "rank": 28
         },
         {
           "id": "recvjibPoXy59R",
@@ -8676,7 +8499,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:19.481Z",
           "updatedAt": "",
-          "rank": 30
+          "rank": 29
         },
         {
           "id": "recvmFNsgX3sga",
@@ -8705,7 +8528,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:26.324Z",
           "updatedAt": "",
-          "rank": 31
+          "rank": 30
         },
         {
           "id": "recvmFMjHkQI2c",
@@ -8734,7 +8557,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:21.540Z",
           "updatedAt": "",
-          "rank": 32
+          "rank": 31
         },
         {
           "id": "rec27gFuTu5oXb",
@@ -8766,7 +8589,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:03:22.020Z",
           "updatedAt": "",
-          "rank": 33
+          "rank": 32
         },
         {
           "id": "recvnfy0w4sjdR",
@@ -8795,7 +8618,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:01.645Z",
           "updatedAt": "",
-          "rank": 34
+          "rank": 33
         },
         {
           "id": "recvmFLyf5kSt3",
@@ -8824,7 +8647,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:18.000Z",
           "updatedAt": "",
-          "rank": 35
+          "rank": 34
         },
         {
           "id": "recvo5wXN30mGX",
@@ -8853,7 +8676,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:40.028Z",
           "updatedAt": "",
-          "rank": 36
+          "rank": 35
         },
         {
           "id": "recvlslgH4e3lC",
@@ -8882,7 +8705,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:36.858Z",
           "updatedAt": "",
-          "rank": 37
+          "rank": 36
         },
         {
           "id": "recvnfyiZELajt",
@@ -8911,7 +8734,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:03.652Z",
           "updatedAt": "",
-          "rank": 38
+          "rank": 37
         },
         {
           "id": "recvneXioPzePe",
@@ -8940,7 +8763,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:45.216Z",
           "updatedAt": "",
-          "rank": 39
+          "rank": 38
         },
         {
           "id": "recvnBNw2Hlm9n",
@@ -8969,7 +8792,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:13.168Z",
           "updatedAt": "",
-          "rank": 40
+          "rank": 39
         },
         {
           "id": "recvneEGgJuf5K",
@@ -8998,7 +8821,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:37.233Z",
           "updatedAt": "",
-          "rank": 41
+          "rank": 40
         },
         {
           "id": "recvo5rqHHGa3j",
@@ -9027,7 +8850,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:27.463Z",
           "updatedAt": "",
-          "rank": 42
+          "rank": 41
         },
         {
           "id": "recvo5vSHpVIjR",
@@ -9056,7 +8879,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:38.282Z",
           "updatedAt": "",
-          "rank": 43
+          "rank": 42
         },
         {
           "id": "recvnqvqiTWocW",
@@ -9085,7 +8908,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:08.044Z",
           "updatedAt": "",
-          "rank": 44
+          "rank": 43
         },
         {
           "id": "recvmFKWX5lp8w",
@@ -9114,7 +8937,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:15.587Z",
           "updatedAt": "",
-          "rank": 45
+          "rank": 44
         },
         {
           "id": "recvlslfZOgAVs",
@@ -9143,7 +8966,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:33.773Z",
           "updatedAt": "",
-          "rank": 46
+          "rank": 45
         },
         {
           "id": "recvmFvyv0a5jK",
@@ -9172,7 +8995,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:12.742Z",
           "updatedAt": "",
-          "rank": 47
+          "rank": 46
         },
         {
           "id": "recvlfSb8LY3OD",
@@ -9201,7 +9024,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:43.645Z",
           "updatedAt": "",
-          "rank": 48
+          "rank": 47
         },
         {
           "id": "recvo5pLB3Uavu",
@@ -9230,7 +9053,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:23.411Z",
           "updatedAt": "",
-          "rank": 49
+          "rank": 48
         },
         {
           "id": "recvnf1g0Yq6mM",
@@ -9259,7 +9082,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:50.398Z",
           "updatedAt": "",
-          "rank": 50
+          "rank": 49
         },
         {
           "id": "recvjibPoXs3y8",
@@ -9288,7 +9111,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:12.894Z",
           "updatedAt": "",
-          "rank": 51
+          "rank": 50
         },
         {
           "id": "recvmFNWvr4aEe",
@@ -9317,7 +9140,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:27.657Z",
           "updatedAt": "",
-          "rank": 52
+          "rank": 51
         },
         {
           "id": "recvlslhg46RnY",
@@ -9346,7 +9169,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:39.923Z",
           "updatedAt": "",
-          "rank": 53
+          "rank": 52
         },
         {
           "id": "recvlsmmnfQr7P",
@@ -9375,7 +9198,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:56.296Z",
           "updatedAt": "",
-          "rank": 54
+          "rank": 53
         },
         {
           "id": "recvmFN1Hw5k5A",
@@ -9404,7 +9227,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:23.293Z",
           "updatedAt": "",
-          "rank": 55
+          "rank": 54
         },
         {
           "id": "recvlsmlSBmmm4",
@@ -9433,7 +9256,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:52.746Z",
           "updatedAt": "",
-          "rank": 56
+          "rank": 55
         },
         {
           "id": "recvlsmlEpQBH6",
@@ -9462,7 +9285,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:51.068Z",
           "updatedAt": "",
-          "rank": 57
+          "rank": 56
         },
         {
           "id": "recvlrzVVl75is",
@@ -9491,7 +9314,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:25.944Z",
           "updatedAt": "",
-          "rank": 58
+          "rank": 57
         },
         {
           "id": "recvlg2EheBtQh",
@@ -9520,7 +9343,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:51.678Z",
           "updatedAt": "",
-          "rank": 59
+          "rank": 58
         },
         {
           "id": "recvlslglAT1FU",
@@ -9549,7 +9372,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:35.303Z",
           "updatedAt": "",
-          "rank": 60
+          "rank": 59
         },
         {
           "id": "recvlsmm87PJTH",
@@ -9578,7 +9401,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:54.445Z",
           "updatedAt": "",
-          "rank": 61
+          "rank": 60
         },
         {
           "id": "recvlrAPkLDg1d",
@@ -9607,7 +9430,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:28.986Z",
           "updatedAt": "",
-          "rank": 62
+          "rank": 61
         },
         {
           "id": "recvj5mg67q3Ad",
@@ -9636,7 +9459,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:55.795Z",
           "updatedAt": "",
-          "rank": 63
+          "rank": 62
         },
         {
           "id": "recvlsmkI02J3R",
@@ -9665,7 +9488,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:44.718Z",
           "updatedAt": "",
-          "rank": 64
+          "rank": 63
         },
         {
           "id": "recvoA7DV02efY",
@@ -9694,7 +9517,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:30.506Z",
           "updatedAt": "",
-          "rank": 65
+          "rank": 64
         },
         {
           "id": "recvnfBFn3GM4Q",
@@ -9723,7 +9546,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:05.036Z",
           "updatedAt": "",
-          "rank": 66
+          "rank": 65
         },
         {
           "id": "recvlslfnDJKSw",
@@ -9752,7 +9575,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:30.593Z",
           "updatedAt": "",
-          "rank": 67
+          "rank": 66
         },
         {
           "id": "recvlslfGKOBRy",
@@ -9781,11 +9604,11 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:31.925Z",
           "updatedAt": "",
-          "rank": 68
+          "rank": 67
         }
       ],
       "createdAt": "2026-12-17T02:26:18.793Z",
-      "updatedAt": "2026-12-17T02:26:18.793Z"
+      "updatedAt": "2026-12-17T06:17:41.322Z"
     },
     {
       "id": "5",
@@ -11589,7 +11412,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.793Z",
-      "updatedAt": "2026-12-17T02:26:18.793Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "4",
@@ -13203,7 +13026,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "3",
@@ -13453,7 +13276,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "2",
@@ -13937,7 +13760,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "1",
@@ -14274,7 +14097,7 @@
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "12",
@@ -14283,8 +14106,8 @@
       "date": "2026-12-17",
       "summary": "12月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品37款",
-        "IOS上榜 / IOS/微小同时上榜 / 测试 / 上线 / 微小上榜",
+        "收录产品59款",
+        "测试 / IOS上榜 / IOS/微小同时上榜 / 微小上榜",
         "7个平台",
         "重点产品0款"
       ],
@@ -14320,6 +14143,64 @@
           "rank": 1
         },
         {
+          "id": "reczz28P78QkjcU5",
+          "name": "奥特曼英雄决战",
+          "genre": "格斗",
+          "topic": "奥特曼IP",
+          "platform": "APP",
+          "developer": "乐堂动漫",
+          "publisher": "乐堂动漫",
+          "sourceText": "3D动作格斗+开放世界探索，延续他们奥特曼的产品，12月17apk测试",
+          "icon": "feishu-assets/reczz28P78QkjcU5-icon-1.png?v=1797436800000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28P78QkjcU5-icon-1.png?v=1797436800000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-17",
+          "firstTestTime": "2026-10-11",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:22:17.527Z",
+          "updatedAt": "",
+          "rank": 2
+        },
+        {
+          "id": "recvo5jJOY2eap",
+          "name": "白银之城",
+          "genre": "开放世界",
+          "topic": "二次元",
+          "platform": "APP",
+          "developer": "上海乐元素",
+          "publisher": "乐元素",
+          "sourceText": "乐元素自研自发的UE5维多利亚时代奇幻侦探题材开放世界ARPG，12月14日全球三端首发，首日下载超1100万，PC收入占比超70%，日韩iOS游戏畅销最高分别第4、第2，国内截至12月17日iOS畅销总榜第28，移动端排名有回落。",
+          "icon": "feishu-assets/recvo5jJOY2eap-icon-1.png?v=1797177600000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvo5jJOY2eap-icon-1.png?v=1797177600000",
+          "status": "IOS上榜",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-14",
+          "firstTestTime": "2025-05-13",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:12:18.162Z",
+          "updatedAt": "",
+          "rank": 3
+        },
+        {
           "id": "recvtyKKjwNlbB",
           "name": "变形金刚：新纪元",
           "genre": "放置RPG",
@@ -14346,7 +14227,39 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:58.659Z",
           "updatedAt": "",
-          "rank": 2
+          "rank": 4
+        },
+        {
+          "id": "reczz28mTEhUOtww",
+          "name": "不败星耀",
+          "genre": "肉鸽",
+          "topic": "魔幻",
+          "platform": "APP",
+          "developer": "深圳九九",
+          "publisher": "深圳九九",
+          "sourceText": "魔幻题材肉鸽，加了搜打撤玩法，demo测试玩法",
+          "icon": "feishu-assets/reczz28mTEhUOtww-icon-1.png?v=1797350400000",
+          "screenshots": [
+            "feishu-assets/reczz28mTEhUOtww-shot-1.jpg?v=1797350400000",
+            "feishu-assets/reczz28mTEhUOtww-shot-2.png?v=1797350400000"
+          ],
+          "cover": "feishu-assets/reczz28mTEhUOtww-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2026-12-16",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:37.721Z",
+          "updatedAt": "",
+          "rank": 5
         },
         {
           "id": "recvttGonSGVtY",
@@ -14375,7 +14288,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:55.659Z",
           "updatedAt": "",
-          "rank": 3
+          "rank": 6
         },
         {
           "id": "recvvUPtMlgtUg",
@@ -14404,7 +14317,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:20:37.212Z",
           "updatedAt": "",
-          "rank": 4
+          "rank": 7
+        },
+        {
+          "id": "reczz28mSWSoCAHn",
+          "name": "代号：星火",
+          "genre": "SLG",
+          "topic": "星际",
+          "platform": "APP",
+          "developer": "点点上海",
+          "publisher": "点点上海",
+          "sourceText": "点点上海研发的科幻机甲题材的SLG，把MOBA式百人团战融入SLG联盟战争里面，改了SLG中后期的联盟战体验，尝试通过职业分工和操作配合，让低战玩家也能在团战中发挥作用，和点点以往WOS、Kingshot的迭代思路有明显区别",
+          "icon": "feishu-assets/reczz28mSWSoCAHn-icon-1.png?v=1797436800000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mSWSoCAHn-icon-1.png?v=1797436800000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-17",
+          "firstTestTime": "2026-12-17",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:33.118Z",
+          "updatedAt": "",
+          "rank": 8
         },
         {
           "id": "reczz28fioyPk2sB",
@@ -14433,7 +14375,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:30.783Z",
           "updatedAt": "",
-          "rank": 5
+          "rank": 9
         },
         {
           "id": "reczz28jO8rBNy8j",
@@ -14444,9 +14386,9 @@
           "developer": "深圳海拓",
           "publisher": "深圳海拓",
           "sourceText": "",
-          "icon": "",
+          "icon": "feishu-assets/reczz28jO8rBNy8j-icon-1.png?v=1796745600000",
           "screenshots": [],
-          "cover": "",
+          "cover": "feishu-assets/reczz28jO8rBNy8j-icon-1.png?v=1796745600000",
           "status": "测试",
           "month": "12月",
           "focus": false,
@@ -14462,7 +14404,126 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:11.720Z",
           "updatedAt": "",
-          "rank": 6
+          "rank": 10
+        },
+        {
+          "id": "reczz28mTgSCmFS4",
+          "name": "愤怒的小鸟：梦幻爆破",
+          "genre": "休闲消除",
+          "topic": "愤怒的小鸟IP",
+          "platform": "APP",
+          "developer": "Rovio",
+          "publisher": "金山",
+          "sourceText": "梦幻爆破主要是消除，物理碰撞、同色泡泡点消，12月9日至13日买量，App Store预计27年1月21日上线",
+          "icon": "feishu-assets/reczz28mTgSCmFS4-icon-1.png?v=1796745600000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mTgSCmFS4-icon-1.png?v=1796745600000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-09",
+          "firstTestTime": "2026-12-09",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:41.202Z",
+          "updatedAt": "",
+          "rank": 11
+        },
+        {
+          "id": "reczz28UhvYZMhM7",
+          "name": "观星者：天命归途",
+          "genre": "放置卡牌",
+          "topic": "三国",
+          "platform": "APP",
+          "developer": "广州九趣",
+          "publisher": "9377",
+          "sourceText": "三国卡牌，研发是原诗悦运营VP出来创业做的公司，老板&制作人黄文超",
+          "icon": "feishu-assets/reczz28UhvYZMhM7-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28UhvYZMhM7-icon-1.png?v=1797264000000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-10-28",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:23:35.222Z",
+          "updatedAt": "",
+          "rank": 12
+        },
+        {
+          "id": "recvhXvKELIEIa",
+          "name": "集合！浆果镇",
+          "genre": "派对游戏",
+          "topic": "二次元生活模拟",
+          "platform": "APP",
+          "developer": "沐瞳广州",
+          "publisher": "朝夕光年",
+          "sourceText": "二次元生活模拟+社交RP产品，朝夕光年发行、Lumi Studio开发，TapTap当前9.2分/73评，广州的团队在做，4月发布预约，7月3发布招募测试，7月23首轮测试，12月18二测",
+          "icon": "feishu-assets/recvhXvKELIEIa-icon-1.png?v=1797523200000",
+          "screenshots": [
+            "feishu-assets/recvhXvKELIEIa-shot-1.png?v=1797523200000",
+            "feishu-assets/recvhXvKELIEIa-shot-2.png?v=1797523200000"
+          ],
+          "cover": "feishu-assets/recvhXvKELIEIa-icon-1.png?v=1797523200000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-18",
+          "firstTestTime": "2026-07-23",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:04:32.683Z",
+          "updatedAt": "",
+          "rank": 13
+        },
+        {
+          "id": "recvrSxeZEprGq",
+          "name": "剑侠情缘：重逢",
+          "genre": "MMORPG",
+          "topic": "武侠",
+          "platform": "APP",
+          "developer": "金山世游",
+          "publisher": "虎牙",
+          "sourceText": "虎牙代理的剑侠IP怀旧向竖屏轻MMO，复刻剑侠世界门派、家族/PVP体系，通过挂机+小程序化降低操作门槛，核心还是吃老剑侠用户回流，8月6APK测试，12月17在tap等渠道删档测",
+          "icon": "feishu-assets/recvrSxeZEprGq-icon-1.png?v=1797436800000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvrSxeZEprGq-icon-1.png?v=1797436800000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-17",
+          "firstTestTime": "2026-08-06",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:17:32.862Z",
+          "updatedAt": "",
+          "rank": 14
         },
         {
           "id": "recvozrj7NR5sn",
@@ -14491,7 +14552,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:07.202Z",
           "updatedAt": "",
-          "rank": 7
+          "rank": 15
         },
         {
           "id": "recvthcQ3g42Ua",
@@ -14520,7 +14581,65 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:22.991Z",
           "updatedAt": "",
-          "rank": 8
+          "rank": 16
+        },
+        {
+          "id": "reczz28mTMMmh4ZI",
+          "name": "军团战场",
+          "genre": "卡牌",
+          "topic": "三国",
+          "platform": "抖小",
+          "developer": "未知团队",
+          "publisher": "广州游伦",
+          "sourceText": "",
+          "icon": "feishu-assets/reczz28mTMMmh4ZI-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mTMMmh4ZI-icon-1.png?v=1797264000000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-12-15",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:38.739Z",
+          "updatedAt": "",
+          "rank": 17
+        },
+        {
+          "id": "reczz28mTYY2rHwM",
+          "name": "开荒不能停",
+          "genre": "模拟经营",
+          "topic": "现代",
+          "platform": "微小",
+          "developer": "",
+          "publisher": "实丰",
+          "sourceText": "现代花园like，先在微小测试，很一般",
+          "icon": "feishu-assets/reczz28mTYY2rHwM-icon-1.png?v=1796918400000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mTYY2rHwM-icon-1.png?v=1796918400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-11",
+          "firstTestTime": "2026-12-11",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:39.932Z",
+          "updatedAt": "",
+          "rank": 18
         },
         {
           "id": "reczz28iZnBLYwlw",
@@ -14549,7 +14668,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:01.836Z",
           "updatedAt": "",
-          "rank": 9
+          "rank": 19
+        },
+        {
+          "id": "reczz28mTBqfjraw",
+          "name": "猎人协会",
+          "genre": "卡牌",
+          "topic": "三国",
+          "platform": "APP",
+          "developer": "郑州鸿戈",
+          "publisher": "草花",
+          "sourceText": "三国卡牌，12月16在apk第一次测试",
+          "icon": "feishu-assets/reczz28mTBqfjraw-icon-1.png?v=1797350400000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mTBqfjraw-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2026-12-16",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:34.146Z",
+          "updatedAt": "",
+          "rank": 20
         },
         {
           "id": "reczz28fk90sTZ5E",
@@ -14578,7 +14726,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:37.046Z",
           "updatedAt": "",
-          "rank": 10
+          "rank": 21
         },
         {
           "id": "reczz28iZpNNBW9d",
@@ -14607,7 +14755,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:03.544Z",
           "updatedAt": "",
-          "rank": 11
+          "rank": 22
         },
         {
           "id": "recvvUS7Wm4pxP",
@@ -14636,7 +14784,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:20:42.081Z",
           "updatedAt": "",
-          "rank": 12
+          "rank": 23
         },
         {
           "id": "recvvUSvFz7Co8",
@@ -14665,7 +14813,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:20:43.476Z",
           "updatedAt": "",
-          "rank": 13
+          "rank": 24
         },
         {
           "id": "reczz28k42PSfQ6w",
@@ -14694,7 +14842,65 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:15.570Z",
           "updatedAt": "",
-          "rank": 14
+          "rank": 25
+        },
+        {
+          "id": "reczz28mVXU8YEZO",
+          "name": "啪啪动物城",
+          "genre": "休闲对战",
+          "topic": "卡通",
+          "platform": "微小",
+          "developer": "杭州晗元",
+          "publisher": "37网游",
+          "sourceText": "爆裂守卫like，横板的休闲对战类，研发是37投资得",
+          "icon": "feishu-assets/reczz28mVXU8YEZO-icon-1.png?v=1797350400000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mVXU8YEZO-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2026-12-16",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:27.676Z",
+          "updatedAt": "",
+          "rank": 26
+        },
+        {
+          "id": "reczz28mVXU8WXaA",
+          "name": "千古江山",
+          "genre": "模拟经营",
+          "topic": "古风",
+          "platform": "微小",
+          "developer": "37自研",
+          "publisher": "37网游",
+          "sourceText": "37内部自研，制作人叫周恩鹏，原广州火羽做过盛世芳华、凤凰心计、最终的梦幻岛这些，产品12月11在微小测试，盛世天下入局+水世界like+宫斗题材，此次是10分钟版本摸底测，大部分内容剧情为主，游戏部分不多，3网在做游戏前期入口测试",
+          "icon": "feishu-assets/reczz28mVXU8WXaA-icon-1.png?v=1796918400000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mVXU8WXaA-icon-1.png?v=1796918400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-11",
+          "firstTestTime": "2026-12-11",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:29.013Z",
+          "updatedAt": "",
+          "rank": 27
         },
         {
           "id": "recvriswy0QtGl",
@@ -14723,7 +14929,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:42.170Z",
           "updatedAt": "",
-          "rank": 15
+          "rank": 28
+        },
+        {
+          "id": "recvo5mCnlGrGJ",
+          "name": "山海奇旅",
+          "genre": "模拟经营",
+          "topic": "治愈",
+          "platform": "APP",
+          "developer": "网易",
+          "publisher": "网易",
+          "sourceText": "种田休闲，网易的生活模拟项目，招募中，核心玩法大概率是家园建造 + 种田钓鱼 + 收集动物/异兽 + 岛屿探索 + 多人轻社交，6月25招募，7月24限量测试，第一次测；12月17apk二测",
+          "icon": "feishu-assets/recvo5mCnlGrGJ-icon-1.png?v=1797436800000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvo5mCnlGrGJ-icon-1.png?v=1797436800000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-17",
+          "firstTestTime": "2025-04-02",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:12:21.638Z",
+          "updatedAt": "",
+          "rank": 29
         },
         {
           "id": "reczz28mRYoAdQHn",
@@ -14731,9 +14966,9 @@
           "genre": "SLG",
           "topic": "三国",
           "platform": "APP",
-          "developer": "",
+          "developer": "37自研",
           "publisher": "37网游",
-          "sourceText": "乐高积木三国slg，37战投投资得研发团队",
+          "sourceText": "乐高积木三国slg，37霸业原班人马迭代的",
           "icon": "feishu-assets/reczz28mRYoAdQHn-icon-1.png?v=1797350400000",
           "screenshots": [],
           "cover": "feishu-assets/reczz28mRYoAdQHn-icon-1.png?v=1797350400000",
@@ -14752,7 +14987,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:18.785Z",
           "updatedAt": "",
-          "rank": 16
+          "rank": 30
         },
         {
           "id": "reczz28iZr7WVx3J",
@@ -14781,7 +15016,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:04.922Z",
           "updatedAt": "",
-          "rank": 17
+          "rank": 31
         },
         {
           "id": "reczz28fkCmgrzdO",
@@ -14810,7 +15045,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:38.373Z",
           "updatedAt": "",
-          "rank": 18
+          "rank": 32
         },
         {
           "id": "reczz28jO8daOaPC",
@@ -14841,7 +15076,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:11.720Z",
           "updatedAt": "",
-          "rank": 19
+          "rank": 33
         },
         {
           "id": "reczz28fmrVjtVXI",
@@ -14870,7 +15105,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:48.046Z",
           "updatedAt": "",
-          "rank": 20
+          "rank": 34
+        },
+        {
+          "id": "recvo5u2xyn6Hm",
+          "name": "无尽保卫战",
+          "genre": "塔防",
+          "topic": "合金弹头IP",
+          "platform": "APP / 微小",
+          "developer": "福州火花集",
+          "publisher": "Play800",
+          "sourceText": "6月25日APK首测，产品是800跑过的IAA项目《合金战线》的混变迭代版本，数值化卡牌养成的路径塔防底层（有人物卡牌与炮塔卡牌两条卡牌养成线），有主角的RPG养成线，9月24调改好后用无尽保卫战在微小测试，10月份开启第三次测试，app叫合金军团，小程序还是用无尽在跑，10月11进了微小畅销，现排79，但只是在测试，估计过几天会跌出，11月APP一直换包在测，重装防线，合金前线等，12月15app首发，先发app在跑小程序，首发iOS进畅销193，17号到141",
+          "icon": "feishu-assets/recvo5u2xyn6Hm-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvo5u2xyn6Hm-icon-1.png?v=1797264000000",
+          "status": "IOS上榜",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-06-25",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:12:33.964Z",
+          "updatedAt": "",
+          "rank": 35
         },
         {
           "id": "recvrjnf7i36vU",
@@ -14899,7 +15163,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:57.006Z",
           "updatedAt": "",
-          "rank": 21
+          "rank": 36
         },
         {
           "id": "recviOGDlEsufc",
@@ -14928,7 +15192,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:05.573Z",
           "updatedAt": "",
-          "rank": 22
+          "rank": 37
+        },
+        {
+          "id": "recvmFLJOhHgQu",
+          "name": "西游奇妙冒险",
+          "genre": "卡牌RPG",
+          "topic": "西游卡通",
+          "platform": "APP / 微小",
+          "developer": "杭州游卡",
+          "publisher": "杭州游卡",
+          "sourceText": "百炼Like，整体养成付费点也是在抽卡上，玩法表现也并没有做微创新，但是美术品质较好，大概率还是能够复洗到一批用户。8月25在好游快爆等渠道测试，微小10月13开始测，和app一起，12月16apk再测",
+          "icon": "feishu-assets/recvmFLJOhHgQu-icon-1.png?v=1797350400000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvmFLJOhHgQu-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2026-03-11",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:11:19.666Z",
+          "updatedAt": "",
+          "rank": 38
         },
         {
           "id": "recvjibPoXVUJQ",
@@ -14957,7 +15250,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:27.468Z",
           "updatedAt": "",
-          "rank": 23
+          "rank": 39
         },
         {
           "id": "recvuvfGp94LuC",
@@ -14986,7 +15279,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:29.767Z",
           "updatedAt": "",
-          "rank": 24
+          "rank": 40
         },
         {
           "id": "reczz28NWLj4ae6c",
@@ -15015,7 +15308,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:07.812Z",
           "updatedAt": "",
-          "rank": 25
+          "rank": 41
         },
         {
           "id": "reczz28iZraghxPm",
@@ -15044,7 +15337,36 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:06.370Z",
           "updatedAt": "",
-          "rank": 26
+          "rank": 42
+        },
+        {
+          "id": "reczz28bkStiLt2f",
+          "name": "小小斗罗",
+          "genre": "卡牌",
+          "topic": "斗罗IP",
+          "platform": "微小",
+          "developer": "37自研",
+          "publisher": "37手游",
+          "sourceText": "APP的斗罗卡牌，上小游戏测，12月15小游戏2测",
+          "icon": "feishu-assets/reczz28bkStiLt2f-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28bkStiLt2f-icon-1.png?v=1797264000000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-11-19",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:24:54.060Z",
+          "updatedAt": "",
+          "rank": 43
         },
         {
           "id": "recvhY2tandn22",
@@ -15075,7 +15397,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:04:52.017Z",
           "updatedAt": "",
-          "rank": 27
+          "rank": 44
         },
         {
           "id": "recviOJqzveHLO",
@@ -15104,7 +15426,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:12.605Z",
           "updatedAt": "",
-          "rank": 28
+          "rank": 45
         },
         {
           "id": "recvo5stn6xER3",
@@ -15133,7 +15455,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:30.395Z",
           "updatedAt": "",
-          "rank": 29
+          "rank": 46
         },
         {
           "id": "recviPcv0WjnNj",
@@ -15162,7 +15484,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:46.267Z",
           "updatedAt": "",
-          "rank": 30
+          "rank": 47
         },
         {
           "id": "recvuSAjCFRuYP",
@@ -15191,7 +15513,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:43.437Z",
           "updatedAt": "",
-          "rank": 31
+          "rank": 48
         },
         {
           "id": "recvswatJ5iLjK",
@@ -15220,7 +15542,65 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:51.977Z",
           "updatedAt": "",
-          "rank": 32
+          "rank": 49
+        },
+        {
+          "id": "reczz28mVXU8Yu8w",
+          "name": "羽衣狐传说",
+          "genre": "SLG",
+          "topic": "微恐",
+          "platform": "微小",
+          "developer": "成都时间赛跑",
+          "publisher": "37手游",
+          "sourceText": "占城+赵云塔防入局，后面接的是SLG，12月14在微小测试",
+          "icon": "feishu-assets/reczz28mVXU8Yu8w-icon-1.png?v=1797177600000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mVXU8Yu8w-icon-1.png?v=1797177600000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-14",
+          "firstTestTime": "2026-12-14",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:31.541Z",
+          "updatedAt": "",
+          "rank": 50
+        },
+        {
+          "id": "reczz28mVgrtL3zY",
+          "name": "长安花开时",
+          "genre": "二合",
+          "topic": "古风",
+          "platform": "微小",
+          "developer": "深圳本非",
+          "publisher": "37网游",
+          "sourceText": "二合+花园，影视入局",
+          "icon": "feishu-assets/reczz28mVgrtL3zY-icon-1.png?v=1797350400000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28mVgrtL3zY-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2026-12-16",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T06:17:30.109Z",
+          "updatedAt": "",
+          "rank": 51
         },
         {
           "id": "reczz28bkUpeWYPX",
@@ -15249,7 +15629,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:56.314Z",
           "updatedAt": "",
-          "rank": 33
+          "rank": 52
         },
         {
           "id": "reczz28iZn9VyX9r",
@@ -15278,7 +15658,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:00.085Z",
           "updatedAt": "",
-          "rank": 34
+          "rank": 53
         },
         {
           "id": "recvozCQzpcnWb",
@@ -15288,11 +15668,11 @@
           "platform": "APP",
           "developer": "游卡",
           "publisher": "游卡",
-          "sourceText": "国漫 IP + 动作 ARPG + 人灵共斗，12月11首发",
+          "sourceText": "游卡自研自发的国漫IP改编3D动作ARPG，12月11首发，首发iOS上榜第56升至第39，截至12月17日回落至第53，首发成绩中规中矩，IP叠加动画第五季开播带来拉新能力比较强，但畅销表现相对一般。目前免费榜衰减较快，畅销榜还在50名左右，接下来主要看第二周能否稳在百名以内，近期《镇魂街》IP，高热的《镇魂街：破晓》走重度卡牌小游戏也有成绩，游卡走3D动作手游，两款都在12月跑出了榜单成绩，这个IP的商业价值还是值得关注的",
           "icon": "feishu-assets/recvozCQzpcnWb-icon-1.png?v=1796918400000",
           "screenshots": [],
           "cover": "feishu-assets/recvozCQzpcnWb-icon-1.png?v=1796918400000",
-          "status": "上线",
+          "status": "IOS上榜",
           "month": "12月",
           "focus": false,
           "sourceUrl": "",
@@ -15307,7 +15687,65 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:15.314Z",
           "updatedAt": "",
-          "rank": 35
+          "rank": 54
+        },
+        {
+          "id": "reczz28MM6LYUAJP",
+          "name": "指尖沙场",
+          "genre": "塔防",
+          "topic": "饥荒",
+          "platform": "微小 / APP",
+          "developer": "杭州浮云",
+          "publisher": "paly800",
+          "sourceText": "原IAA产品，800接过去改成了肉鸽塔防，再做付费测试，12月15apk测试",
+          "icon": "feishu-assets/reczz28MM6LYUAJP-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/reczz28MM6LYUAJP-icon-1.png?v=1797264000000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-06-28",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:21:54.087Z",
+          "updatedAt": "",
+          "rank": 55
+        },
+        {
+          "id": "recvlsmklGjVw5",
+          "name": "追逐卡蕾多",
+          "genre": "RPG",
+          "topic": "二次元",
+          "platform": "APP",
+          "developer": "腾讯旗下 Fizzglee Studio",
+          "publisher": "腾讯",
+          "sourceText": "腾讯自研二游，研发为腾讯旗下 Fizzglee Studio / 飞驰蛤蜊工作室，主打机车 × 美少女的3D二次元心跳RPG，优先在海外招募测，版号下了回国内测，5月版号下了，7月16国内首测,12月16二测",
+          "icon": "feishu-assets/recvlsmklGjVw5-icon-1.png?v=1797350400000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvlsmklGjVw5-icon-1.png?v=1797350400000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-16",
+          "firstTestTime": "2025-09-11",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:10:43.192Z",
+          "updatedAt": "",
+          "rank": 56
         },
         {
           "id": "reczz28k46omo3UH",
@@ -15336,7 +15774,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:26:17.480Z",
           "updatedAt": "",
-          "rank": 36
+          "rank": 57
         },
         {
           "id": "reczz28iZkQxh55U",
@@ -15365,11 +15803,40 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:57.890Z",
           "updatedAt": "",
-          "rank": 37
+          "rank": 58
+        },
+        {
+          "id": "recvqyaTgCLSiZ",
+          "name": "Shelter Days: Survival",
+          "genre": "SLG",
+          "topic": "卡通",
+          "platform": "APP",
+          "developer": "易娱",
+          "publisher": "37games",
+          "sourceText": "瘟疫的换皮，改成丧尸，在T1国家测试",
+          "icon": "feishu-assets/recvqyaTgCLSiZ-icon-1.png?v=1797264000000",
+          "screenshots": [],
+          "cover": "feishu-assets/recvqyaTgCLSiZ-icon-1.png?v=1797264000000",
+          "status": "测试",
+          "month": "12月",
+          "focus": false,
+          "sourceUrl": "",
+          "releaseStatus": "可发布",
+          "reason": "",
+          "judgement": "",
+          "latestNodeTime": "2026-12-15",
+          "firstTestTime": "2026-07-16",
+          "finalTestTime": "",
+          "publicTestTime": "",
+          "launchTime": "",
+          "publicNode": "",
+          "createdAt": "2026-12-17T02:16:26.728Z",
+          "updatedAt": "",
+          "rank": 59
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "11",
@@ -15378,8 +15845,8 @@
       "date": "2026-12-17",
       "summary": "11月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品114款",
-        "IOS上榜 / 测试 / 微小上榜 / IOS/微小同时上榜",
+        "收录产品112款",
+        "IOS上榜 / 测试 / IOS/微小同时上榜 / 微小上榜",
         "10个平台",
         "重点产品1款"
       ],
@@ -17799,35 +18266,6 @@
           "rank": 83
         },
         {
-          "id": "recvo5u2xyn6Hm",
-          "name": "无尽保卫战",
-          "genre": "塔防",
-          "topic": "卡通",
-          "platform": "APP / 微小",
-          "developer": "福州火花集",
-          "publisher": "Play800",
-          "sourceText": "6月25日APK首测，产品是800跑过的IAA项目《合金战线》的混变迭代版本，数值化卡牌养成的路径塔防底层（有人物卡牌与炮塔卡牌两条卡牌养成线），也有主角的RPG养成线，9月24调改好后用无尽保卫战在微小测试，10月份开启第三次测试，app叫合金军团，小程序还是用无尽在跑，10月11进了微小畅销，现排79，但只是在测试，估计过几天会跌出，11月APP一直换包在测，重装防线，合金前线等",
-          "icon": "feishu-assets/recvo5u2xyn6Hm-icon-1.png?v=1793894400000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvo5u2xyn6Hm-icon-1.png?v=1793894400000",
-          "status": "微小上榜",
-          "month": "11月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-11-06",
-          "firstTestTime": "2026-06-25",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:12:33.964Z",
-          "updatedAt": "",
-          "rank": 84
-        },
-        {
           "id": "recvjhhIjbsHPo",
           "name": "无尽之秘",
           "genre": "放置RPG",
@@ -17856,7 +18294,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:05.101Z",
           "updatedAt": "",
-          "rank": 85
+          "rank": 84
         },
         {
           "id": "reczz28XTNVQU7r0",
@@ -17885,7 +18323,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:55.253Z",
           "updatedAt": "",
-          "rank": 86
+          "rank": 85
         },
         {
           "id": "reczz28VRGaGeFgR",
@@ -17914,7 +18352,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:47.410Z",
           "updatedAt": "",
-          "rank": 87
+          "rank": 86
         },
         {
           "id": "reczz28UdtSbgF7q",
@@ -17943,7 +18381,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:28.801Z",
           "updatedAt": "",
-          "rank": 88
+          "rank": 87
         },
         {
           "id": "reczz28aJoOhhM4f",
@@ -17972,7 +18410,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:44.126Z",
           "updatedAt": "",
-          "rank": 89
+          "rank": 88
         },
         {
           "id": "reczz28XQ9uY5CzL",
@@ -18001,7 +18439,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:50.942Z",
           "updatedAt": "",
-          "rank": 90
+          "rank": 89
         },
         {
           "id": "reczz28bmAlnTcTP",
@@ -18030,7 +18468,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:05.733Z",
           "updatedAt": "",
-          "rank": 91
+          "rank": 90
         },
         {
           "id": "recvqxuthTsZ6G",
@@ -18059,7 +18497,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:03.321Z",
           "updatedAt": "",
-          "rank": 92
+          "rank": 91
         },
         {
           "id": "recvo5t26iPIID",
@@ -18088,7 +18526,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:32.012Z",
           "updatedAt": "",
-          "rank": 93
+          "rank": 92
         },
         {
           "id": "reczz28fmy1zIVyb",
@@ -18117,36 +18555,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:50.125Z",
           "updatedAt": "",
-          "rank": 94
-        },
-        {
-          "id": "reczz28bkStiLt2f",
-          "name": "小小斗罗",
-          "genre": "卡牌",
-          "topic": "斗罗IP",
-          "platform": "微小",
-          "developer": "37自研",
-          "publisher": "37手游",
-          "sourceText": "APP的斗罗卡牌，上小游戏测",
-          "icon": "feishu-assets/reczz28bkStiLt2f-icon-1.png?v=1795017600000",
-          "screenshots": [],
-          "cover": "feishu-assets/reczz28bkStiLt2f-icon-1.png?v=1795017600000",
-          "status": "测试",
-          "month": "11月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-11-19",
-          "firstTestTime": "2026-11-19",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:24:54.060Z",
-          "updatedAt": "",
-          "rank": 95
+          "rank": 93
         },
         {
           "id": "reczz28aByDE9856",
@@ -18175,7 +18584,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:25.102Z",
           "updatedAt": "",
-          "rank": 96
+          "rank": 94
         },
         {
           "id": "reczz28aJsTEj45N",
@@ -18204,7 +18613,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:45.709Z",
           "updatedAt": "",
-          "rank": 97
+          "rank": 95
         },
         {
           "id": "recvoA6IHRT9u8",
@@ -18233,7 +18642,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:27.534Z",
           "updatedAt": "",
-          "rank": 98
+          "rank": 96
         },
         {
           "id": "recvlgdwhfKvxQ",
@@ -18262,7 +18671,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:10:00.851Z",
           "updatedAt": "",
-          "rank": 99
+          "rank": 97
         },
         {
           "id": "reczz28d2Evc6SUR",
@@ -18291,7 +18700,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:21.226Z",
           "updatedAt": "",
-          "rank": 100
+          "rank": 98
         },
         {
           "id": "reczz28fmLyL1q9F",
@@ -18320,7 +18729,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:41.285Z",
           "updatedAt": "",
-          "rank": 101
+          "rank": 99
         },
         {
           "id": "reczz28UicPB2IaQ",
@@ -18349,7 +18758,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:41.573Z",
           "updatedAt": "",
-          "rank": 102
+          "rank": 100
         },
         {
           "id": "reczz28d2Ve14xl2",
@@ -18378,7 +18787,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:23.035Z",
           "updatedAt": "",
-          "rank": 103
+          "rank": 101
         },
         {
           "id": "reczz28bm6KxuweE",
@@ -18407,7 +18816,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:04.368Z",
           "updatedAt": "",
-          "rank": 104
+          "rank": 102
         },
         {
           "id": "reczz28aJyZW3k14",
@@ -18436,7 +18845,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:47.333Z",
           "updatedAt": "",
-          "rank": 105
+          "rank": 103
         },
         {
           "id": "reczz28gyzl6janX",
@@ -18465,7 +18874,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:56.023Z",
           "updatedAt": "",
-          "rank": 106
+          "rank": 104
         },
         {
           "id": "reczz28bkWbzyCho",
@@ -18494,7 +18903,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:57.847Z",
           "updatedAt": "",
-          "rank": 107
+          "rank": 105
         },
         {
           "id": "reczz28fiwxI7skU",
@@ -18523,7 +18932,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:33.869Z",
           "updatedAt": "",
-          "rank": 108
+          "rank": 106
         },
         {
           "id": "reczz28d26fmvnLg",
@@ -18552,7 +18961,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:18.000Z",
           "updatedAt": "",
-          "rank": 109
+          "rank": 107
         },
         {
           "id": "recvlg2E4AemZn",
@@ -18581,7 +18990,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:49.995Z",
           "updatedAt": "",
-          "rank": 110
+          "rank": 108
         },
         {
           "id": "recvpfejybyTqQ",
@@ -18610,7 +19019,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:03.233Z",
           "updatedAt": "",
-          "rank": 111
+          "rank": 109
         },
         {
           "id": "reczz28bmDdYNH4p",
@@ -18639,7 +19048,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:25:07.472Z",
           "updatedAt": "",
-          "rank": 112
+          "rank": 110
         },
         {
           "id": "recvjibPoXk9Gj",
@@ -18668,7 +19077,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:50.574Z",
           "updatedAt": "",
-          "rank": 113
+          "rank": 111
         },
         {
           "id": "reczz28XUMKAZHmW",
@@ -18697,11 +19106,11 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:24:15.440Z",
           "updatedAt": "",
-          "rank": 114
+          "rank": 112
         }
       ],
       "createdAt": "2026-12-17T02:26:18.794Z",
-      "updatedAt": "2026-12-17T02:26:18.794Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     },
     {
       "id": "10",
@@ -18710,7 +19119,7 @@
       "date": "2026-12-17",
       "summary": "10月收录的新游产品列表，支持持续录入、筛选和对外展示。",
       "metrics": [
-        "收录产品97款",
+        "收录产品93款",
         "测试 / 微小上榜 / IOS上榜 / 招募 / 上线",
         "9个平台",
         "重点产品1款"
@@ -18749,35 +19158,6 @@
           "rank": 1
         },
         {
-          "id": "reczz28P78QkjcU5",
-          "name": "奥特曼英雄决战",
-          "genre": "格斗",
-          "topic": "奥特曼IP",
-          "platform": "APP",
-          "developer": "乐堂动漫",
-          "publisher": "乐堂动漫",
-          "sourceText": "3D动作格斗+开放世界探索，延续他们奥特曼的产品",
-          "icon": "feishu-assets/reczz28P78QkjcU5-icon-1.png?v=1792598400000",
-          "screenshots": [],
-          "cover": "feishu-assets/reczz28P78QkjcU5-icon-1.png?v=1792598400000",
-          "status": "测试",
-          "month": "10月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-10-22",
-          "firstTestTime": "2026-10-11",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:22:17.527Z",
-          "updatedAt": "",
-          "rank": 2
-        },
-        {
           "id": "recvji5Wozcljl",
           "name": "保卫鼠鼠",
           "genre": "塔防",
@@ -18804,7 +19184,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:14.074Z",
           "updatedAt": "",
-          "rank": 3
+          "rank": 2
         },
         {
           "id": "recvnwi1pcdx9E",
@@ -18835,7 +19215,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:11.454Z",
           "updatedAt": "",
-          "rank": 4
+          "rank": 3
         },
         {
           "id": "reczz28KkgLZJDNI",
@@ -18864,7 +19244,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:32.709Z",
           "updatedAt": "",
-          "rank": 5
+          "rank": 4
         },
         {
           "id": "reczz28Rxe1R24UZ",
@@ -18893,7 +19273,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:02.951Z",
           "updatedAt": "",
-          "rank": 6
+          "rank": 5
         },
         {
           "id": "reczz28RthaFQnVj",
@@ -18922,7 +19302,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:53.254Z",
           "updatedAt": "",
-          "rank": 7
+          "rank": 6
         },
         {
           "id": "reczz28UhzYcLLrQ",
@@ -18951,7 +19331,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:38.492Z",
           "updatedAt": "",
-          "rank": 8
+          "rank": 7
         },
         {
           "id": "reczz28T4BfH6gUr",
@@ -18980,7 +19360,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:23.804Z",
           "updatedAt": "",
-          "rank": 9
+          "rank": 8
         },
         {
           "id": "reczz28MO2SwwvNQ",
@@ -19009,7 +19389,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:59.711Z",
           "updatedAt": "",
-          "rank": 10
+          "rank": 9
         },
         {
           "id": "reczz28Rs3s9fHZh",
@@ -19040,7 +19420,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:51.778Z",
           "updatedAt": "",
-          "rank": 11
+          "rank": 10
         },
         {
           "id": "reczz28L9FG7lXOc",
@@ -19069,7 +19449,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:47.416Z",
           "updatedAt": "",
-          "rank": 12
+          "rank": 11
         },
         {
           "id": "reczz28TWDpQ2V8g",
@@ -19098,7 +19478,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:27.374Z",
           "updatedAt": "",
-          "rank": 13
+          "rank": 12
         },
         {
           "id": "reczz28Rwtuzy1We",
@@ -19127,7 +19507,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:59.703Z",
           "updatedAt": "",
-          "rank": 14
+          "rank": 13
         },
         {
           "id": "reczz28P7up01pmC",
@@ -19156,7 +19536,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:28.929Z",
           "updatedAt": "",
-          "rank": 15
+          "rank": 14
         },
         {
           "id": "reczz28Rxyds66uO",
@@ -19185,7 +19565,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:11.013Z",
           "updatedAt": "",
-          "rank": 16
+          "rank": 15
         },
         {
           "id": "reczz28T49lhCQIq",
@@ -19214,7 +19594,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:22.405Z",
           "updatedAt": "",
-          "rank": 17
+          "rank": 16
         },
         {
           "id": "reczz28P7r3Nk7eG",
@@ -19245,7 +19625,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:25.907Z",
           "updatedAt": "",
-          "rank": 18
+          "rank": 17
         },
         {
           "id": "reczz28P7u0I4tOC",
@@ -19274,7 +19654,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:27.575Z",
           "updatedAt": "",
-          "rank": 19
+          "rank": 18
         },
         {
           "id": "reczz28RwgMhaZZt",
@@ -19303,7 +19683,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:58.234Z",
           "updatedAt": "",
-          "rank": 20
+          "rank": 19
         },
         {
           "id": "reczz28KmD2AkWyh",
@@ -19332,7 +19712,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:39.149Z",
           "updatedAt": "",
-          "rank": 21
+          "rank": 20
         },
         {
           "id": "recvpj3gNCNfEM",
@@ -19363,7 +19743,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:14:09.906Z",
           "updatedAt": "",
-          "rank": 22
+          "rank": 21
         },
         {
           "id": "reczz28KoYNfWR6t",
@@ -19392,36 +19772,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:40.563Z",
           "updatedAt": "",
-          "rank": 23
-        },
-        {
-          "id": "reczz28UhvYZMhM7",
-          "name": "观星者：天命归途",
-          "genre": "放置卡牌",
-          "topic": "三国",
-          "platform": "APP",
-          "developer": "广州九趣",
-          "publisher": "9377",
-          "sourceText": "三国卡牌，研发是原诗悦运营VP出来创业做的公司，老板&制作人黄文超",
-          "icon": "feishu-assets/reczz28UhvYZMhM7-icon-1.png?v=1793116800000",
-          "screenshots": [],
-          "cover": "feishu-assets/reczz28UhvYZMhM7-icon-1.png?v=1793116800000",
-          "status": "测试",
-          "month": "10月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-10-28",
-          "firstTestTime": "2026-10-28",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:23:35.222Z",
-          "updatedAt": "",
-          "rank": 24
+          "rank": 22
         },
         {
           "id": "recvjibPoX50Yu",
@@ -19452,7 +19803,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:06.464Z",
           "updatedAt": "",
-          "rank": 25
+          "rank": 23
         },
         {
           "id": "reczz28PAEXAQm4n",
@@ -19481,7 +19832,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:30.308Z",
           "updatedAt": "",
-          "rank": 26
+          "rank": 24
         },
         {
           "id": "reczz28SHbjWPwR7",
@@ -19510,7 +19861,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:12.460Z",
           "updatedAt": "",
-          "rank": 27
+          "rank": 25
         },
         {
           "id": "reczz28RxkuzFRAR",
@@ -19539,7 +19890,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:08.025Z",
           "updatedAt": "",
-          "rank": 28
+          "rank": 26
         },
         {
           "id": "recviP8avRPicB",
@@ -19568,7 +19919,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:35.985Z",
           "updatedAt": "",
-          "rank": 29
+          "rank": 27
         },
         {
           "id": "recvvbiuIehOaZ",
@@ -19597,7 +19948,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:52.945Z",
           "updatedAt": "",
-          "rank": 30
+          "rank": 28
         },
         {
           "id": "reczz28L9L2PodB0",
@@ -19626,7 +19977,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:49.362Z",
           "updatedAt": "",
-          "rank": 31
+          "rank": 29
         },
         {
           "id": "reczz28Kl62b3F9P",
@@ -19655,7 +20006,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:34.288Z",
           "updatedAt": "",
-          "rank": 32
+          "rank": 30
         },
         {
           "id": "reczz28ML4KA2OS3",
@@ -19684,7 +20035,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:52.516Z",
           "updatedAt": "",
-          "rank": 33
+          "rank": 31
         },
         {
           "id": "reczz28P6P43Us3S",
@@ -19713,7 +20064,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:12.431Z",
           "updatedAt": "",
-          "rank": 34
+          "rank": 32
         },
         {
           "id": "recvvbhFdcaZq4",
@@ -19742,7 +20093,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:19:51.402Z",
           "updatedAt": "",
-          "rank": 35
+          "rank": 33
         },
         {
           "id": "reczz28Rrm2FT1Bl",
@@ -19771,7 +20122,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:48.737Z",
           "updatedAt": "",
-          "rank": 36
+          "rank": 34
         },
         {
           "id": "reczz28RreTzsGFp",
@@ -19800,7 +20151,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:47.214Z",
           "updatedAt": "",
-          "rank": 37
+          "rank": 35
         },
         {
           "id": "recvjibPoXjUD7",
@@ -19829,7 +20180,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:08:22.297Z",
           "updatedAt": "",
-          "rank": 38
+          "rank": 36
         },
         {
           "id": "recvo5q2LGq1b6",
@@ -19858,7 +20209,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:25.225Z",
           "updatedAt": "",
-          "rank": 39
+          "rank": 37
         },
         {
           "id": "reczz28Km1Wuwfdp",
@@ -19887,7 +20238,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:35.938Z",
           "updatedAt": "",
-          "rank": 40
+          "rank": 38
         },
         {
           "id": "reczz28NuvOV3t40",
@@ -19916,7 +20267,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:10.953Z",
           "updatedAt": "",
-          "rank": 41
+          "rank": 39
         },
         {
           "id": "reczz28NWCTojmLp",
@@ -19945,7 +20296,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:06.322Z",
           "updatedAt": "",
-          "rank": 42
+          "rank": 40
         },
         {
           "id": "reczz28P7QEvSA76",
@@ -19974,7 +20325,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:19.287Z",
           "updatedAt": "",
-          "rank": 43
+          "rank": 41
         },
         {
           "id": "recvozXS9ymk1D",
@@ -20003,7 +20354,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:21.281Z",
           "updatedAt": "",
-          "rank": 44
+          "rank": 42
         },
         {
           "id": "recvrjmeRaqde8",
@@ -20032,7 +20383,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:55.103Z",
           "updatedAt": "",
-          "rank": 45
+          "rank": 43
         },
         {
           "id": "reczz28SflrnvHag",
@@ -20061,7 +20412,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:15.782Z",
           "updatedAt": "",
-          "rank": 46
+          "rank": 44
         },
         {
           "id": "recvmc7BoeUpK2",
@@ -20090,7 +20441,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:09.479Z",
           "updatedAt": "",
-          "rank": 47
+          "rank": 45
         },
         {
           "id": "reczz28QHkpvHcGH",
@@ -20119,7 +20470,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:39.641Z",
           "updatedAt": "",
-          "rank": 48
+          "rank": 46
         },
         {
           "id": "reczz28L93TaJqn4",
@@ -20148,7 +20499,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:43.572Z",
           "updatedAt": "",
-          "rank": 49
+          "rank": 47
         },
         {
           "id": "reczz28LYclWleyD",
@@ -20177,7 +20528,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:50.877Z",
           "updatedAt": "",
-          "rank": 50
+          "rank": 48
         },
         {
           "id": "reczz28PAv4UyI95",
@@ -20206,7 +20557,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:31.931Z",
           "updatedAt": "",
-          "rank": 51
+          "rank": 49
         },
         {
           "id": "reczz28QHqJLRwOK",
@@ -20237,7 +20588,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:44.217Z",
           "updatedAt": "",
-          "rank": 52
+          "rank": 50
         },
         {
           "id": "reczz28QHl5V74qk",
@@ -20266,7 +20617,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:41.473Z",
           "updatedAt": "",
-          "rank": 53
+          "rank": 51
         },
         {
           "id": "reczz28P7o2f0IFS",
@@ -20295,7 +20646,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:22.425Z",
           "updatedAt": "",
-          "rank": 54
+          "rank": 52
         },
         {
           "id": "reczz28Km8BM3iw6",
@@ -20324,7 +20675,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:37.343Z",
           "updatedAt": "",
-          "rank": 55
+          "rank": 53
         },
         {
           "id": "recvpTeJnPlrkg",
@@ -20353,7 +20704,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:27.365Z",
           "updatedAt": "",
-          "rank": 56
+          "rank": 54
         },
         {
           "id": "reczz28PWWmV8EJW",
@@ -20382,7 +20733,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:36.554Z",
           "updatedAt": "",
-          "rank": 57
+          "rank": 55
         },
         {
           "id": "reczz28T46cTJ0eU",
@@ -20411,7 +20762,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:17.699Z",
           "updatedAt": "",
-          "rank": 58
+          "rank": 56
         },
         {
           "id": "reczz28NWLlPXIhC",
@@ -20440,7 +20791,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:09.345Z",
           "updatedAt": "",
-          "rank": 59
+          "rank": 57
         },
         {
           "id": "recvozXN6eeYJ9",
@@ -20469,7 +20820,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:19.815Z",
           "updatedAt": "",
-          "rank": 60
+          "rank": 58
         },
         {
           "id": "recvnBVq3S8lnK",
@@ -20498,7 +20849,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:14.822Z",
           "updatedAt": "",
-          "rank": 61
+          "rank": 59
         },
         {
           "id": "reczz28Kk92o9O0q",
@@ -20527,7 +20878,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:30.765Z",
           "updatedAt": "",
-          "rank": 62
+          "rank": 60
         },
         {
           "id": "recvtcALaIVUSu",
@@ -20556,7 +20907,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:18:14.015Z",
           "updatedAt": "",
-          "rank": 63
+          "rank": 61
         },
         {
           "id": "reczz28SfS1sb2G0",
@@ -20585,7 +20936,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:13.859Z",
           "updatedAt": "",
-          "rank": 64
+          "rank": 62
         },
         {
           "id": "recvlg8euQwYN7",
@@ -20614,7 +20965,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:09:57.594Z",
           "updatedAt": "",
-          "rank": 65
+          "rank": 63
         },
         {
           "id": "reczz28Mkpio6TYQ",
@@ -20643,7 +20994,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:04.717Z",
           "updatedAt": "",
-          "rank": 66
+          "rank": 64
         },
         {
           "id": "reczz28UhyShIpdD",
@@ -20672,7 +21023,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:37.013Z",
           "updatedAt": "",
-          "rank": 67
+          "rank": 65
         },
         {
           "id": "reczz28T48jwOXcV",
@@ -20703,7 +21054,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:20.930Z",
           "updatedAt": "",
-          "rank": 68
+          "rank": 66
         },
         {
           "id": "reczz28P6lNkSZqb",
@@ -20732,7 +21083,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:14.085Z",
           "updatedAt": "",
-          "rank": 69
+          "rank": 67
         },
         {
           "id": "reczz28PAzm8tCWJ",
@@ -20761,7 +21112,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:33.408Z",
           "updatedAt": "",
-          "rank": 70
+          "rank": 68
         },
         {
           "id": "reczz28TWALs7V3d",
@@ -20790,7 +21141,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:25.168Z",
           "updatedAt": "",
-          "rank": 71
+          "rank": 69
         },
         {
           "id": "reczz28RxmO8T2uw",
@@ -20819,7 +21170,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:09.452Z",
           "updatedAt": "",
-          "rank": 72
+          "rank": 70
         },
         {
           "id": "recviORlI0ZFv7",
@@ -20850,7 +21201,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:07:18.734Z",
           "updatedAt": "",
-          "rank": 73
+          "rank": 71
         },
         {
           "id": "reczz28UeBznlsEb",
@@ -20879,36 +21230,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:33.602Z",
           "updatedAt": "",
-          "rank": 74
-        },
-        {
-          "id": "recvmFLJOhHgQu",
-          "name": "西游奇妙冒险",
-          "genre": "卡牌RPG",
-          "topic": "西游卡通",
-          "platform": "APP / 微小",
-          "developer": "杭州游卡",
-          "publisher": "杭州游卡",
-          "sourceText": "百炼Like，整体养成付费点也是在抽卡上，玩法表现也并没有做微创新，但是美术品质较好，大概率还是能够复洗到一批用户。8月25在好游快爆等渠道测试，微小10月13开始测，和app一起",
-          "icon": "feishu-assets/recvmFLJOhHgQu-icon-1.png?v=1791820800000",
-          "screenshots": [],
-          "cover": "feishu-assets/recvmFLJOhHgQu-icon-1.png?v=1791820800000",
-          "status": "测试",
-          "month": "10月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-10-13",
-          "firstTestTime": "2026-03-11",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:11:19.666Z",
-          "updatedAt": "",
-          "rank": 75
+          "rank": 72
         },
         {
           "id": "reczz28MO46OuXZL",
@@ -20937,7 +21259,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:01.239Z",
           "updatedAt": "",
-          "rank": 76
+          "rank": 73
         },
         {
           "id": "recvqy7jsGFWRH",
@@ -20966,7 +21288,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:16:20.383Z",
           "updatedAt": "",
-          "rank": 77
+          "rank": 74
         },
         {
           "id": "reczz28RwZYwldJ1",
@@ -20995,7 +21317,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:56.432Z",
           "updatedAt": "",
-          "rank": 78
+          "rank": 75
         },
         {
           "id": "reczz28MMFcwNmSJ",
@@ -21026,7 +21348,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:58.107Z",
           "updatedAt": "",
-          "rank": 79
+          "rank": 76
         },
         {
           "id": "recvpZHRcBgJ1A",
@@ -21055,7 +21377,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:15:39.619Z",
           "updatedAt": "",
-          "rank": 80
+          "rank": 77
         },
         {
           "id": "reczz28UiJ8jmcUW",
@@ -21084,7 +21406,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:40.024Z",
           "updatedAt": "",
-          "rank": 81
+          "rank": 78
         },
         {
           "id": "recvrSTgZGndGM",
@@ -21113,7 +21435,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:17:34.791Z",
           "updatedAt": "",
-          "rank": 82
+          "rank": 79
         },
         {
           "id": "reczz28Rvn3SEnnt",
@@ -21142,7 +21464,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:54.704Z",
           "updatedAt": "",
-          "rank": 83
+          "rank": 80
         },
         {
           "id": "reczz28Ue0j5ikFp",
@@ -21171,7 +21493,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:31.827Z",
           "updatedAt": "",
-          "rank": 84
+          "rank": 81
         },
         {
           "id": "reczz28PWXqmkrlx",
@@ -21200,7 +21522,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:38.248Z",
           "updatedAt": "",
-          "rank": 85
+          "rank": 82
         },
         {
           "id": "reczz28L9EpMSg2O",
@@ -21229,7 +21551,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:45.695Z",
           "updatedAt": "",
-          "rank": 86
+          "rank": 83
         },
         {
           "id": "recvvVQUOOIa5x",
@@ -21258,7 +21580,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:03.847Z",
           "updatedAt": "",
-          "rank": 87
+          "rank": 84
         },
         {
           "id": "reczz28RxZFCLFnF",
@@ -21287,7 +21609,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:01.490Z",
           "updatedAt": "",
-          "rank": 88
+          "rank": 85
         },
         {
           "id": "reczz28QJUUpVEGE",
@@ -21316,7 +21638,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:45.709Z",
           "updatedAt": "",
-          "rank": 89
+          "rank": 86
         },
         {
           "id": "recvwtyCklZqJ3",
@@ -21345,7 +21667,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:21:12.096Z",
           "updatedAt": "",
-          "rank": 90
+          "rank": 87
         },
         {
           "id": "recvoK5JvbEmGL",
@@ -21374,7 +21696,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:13:33.506Z",
           "updatedAt": "",
-          "rank": 91
+          "rank": 88
         },
         {
           "id": "reczz28Rxh0qF5ZW",
@@ -21405,36 +21727,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:23:06.422Z",
           "updatedAt": "",
-          "rank": 92
-        },
-        {
-          "id": "reczz28MM6LYUAJP",
-          "name": "指尖沙场",
-          "genre": "塔防",
-          "topic": "饥荒",
-          "platform": "微小",
-          "developer": "杭州浮云",
-          "publisher": "paly800",
-          "sourceText": "原IAA产品，800接过去改成了肉鸽塔防，再做付费测试",
-          "icon": "feishu-assets/reczz28MM6LYUAJP-icon-1.png?v=1791388800000",
-          "screenshots": [],
-          "cover": "feishu-assets/reczz28MM6LYUAJP-icon-1.png?v=1791388800000",
-          "status": "测试",
-          "month": "10月",
-          "focus": false,
-          "sourceUrl": "",
-          "releaseStatus": "可发布",
-          "reason": "",
-          "judgement": "",
-          "latestNodeTime": "2026-10-08",
-          "firstTestTime": "2026-06-28",
-          "finalTestTime": "",
-          "publicTestTime": "",
-          "launchTime": "",
-          "publicNode": "",
-          "createdAt": "2026-12-17T02:21:54.087Z",
-          "updatedAt": "",
-          "rank": 93
+          "rank": 89
         },
         {
           "id": "reczz28MO7ZQXbCc",
@@ -21463,7 +21756,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:02.777Z",
           "updatedAt": "",
-          "rank": 94
+          "rank": 90
         },
         {
           "id": "reczz28P71XGvCWF",
@@ -21492,7 +21785,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:22:15.894Z",
           "updatedAt": "",
-          "rank": 95
+          "rank": 91
         },
         {
           "id": "recvnC1zWpY9IS",
@@ -21521,7 +21814,7 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:12:16.496Z",
           "updatedAt": "",
-          "rank": 96
+          "rank": 92
         },
         {
           "id": "recvlsmnhMcniD",
@@ -21550,11 +21843,11 @@
           "publicNode": "",
           "createdAt": "2026-12-17T02:11:03.295Z",
           "updatedAt": "",
-          "rank": 97
+          "rank": 93
         }
       ],
       "createdAt": "2026-12-17T02:26:18.795Z",
-      "updatedAt": "2026-12-17T02:26:18.795Z"
+      "updatedAt": "2026-12-17T06:17:41.323Z"
     }
   ]
 }

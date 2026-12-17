@@ -339,17 +339,32 @@ function filteredProducts(board) {
     });
 }
 
+const shanghaiTime = new Intl.DateTimeFormat("zh-CN", {
+  timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit",
+  hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+});
+
+function radarTime(value = new Date()) {
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? "" : shanghaiTime.format(date).replaceAll("/", "-");
+}
+
+function defaultBoardId() {
+  const month = Number(radarTime().slice(5, 7));
+  return state.boards.find(board => board.period === `${month}月`)?.id || state.boards[0]?.id || "all";
+}
+
 function renderFilters() {
   const periodFilter = $("#periodFilter");
   const statusFilter = $("#statusFilter");
-  const currentPeriod = periodFilter.value || "all";
+  const currentPeriod = periodFilter.value;
   const currentStatus = statusFilter.value || "";
 
   periodFilter.innerHTML = `<option value="all">全部时间</option>` + state.boards
     .map(board => `<option value="${escapeHtml(board.id)}">${escapeHtml(board.period || board.title)}</option>`)
     .join("");
-  const defaultPeriod = state.boards.find(board => board.period === "8月")?.id || state.boards[0]?.id || "all";
-  periodFilter.value = state.boards.some(board => board.id === currentPeriod) ? currentPeriod : defaultPeriod;
+  periodFilter.value = currentPeriod === "all" || state.boards.some(board => board.id === currentPeriod)
+    ? currentPeriod : defaultBoardId();
 
   const statuses = [...new Set(state.boards.flatMap(board => (board.products || []).map(product => product.status).filter(Boolean)))];
   statusFilter.innerHTML = `<option value="">全部状态</option>` + statuses
@@ -443,7 +458,7 @@ function renderTestingPage() {
   const root = $("#boardRoot");
   $("#libraryFilters")?.classList.add("hidden");
   const boards = state.boards || [];
-  const currentBoardId = page.dataset.testingBoard || boards[0]?.id || "";
+  const currentBoardId = page.dataset.testingBoard || $("#periodFilter").value || defaultBoardId();
   const allTime = currentBoardId === "all";
   const board = allTime ? null : (boards.find(item => item.id === currentBoardId) || boards[0]);
   if (!allTime && !board) return false;
@@ -535,7 +550,8 @@ function renderRankingPage() {
   const root = $("#boardRoot");
   $("#libraryFilters")?.classList.add("hidden");
   const boards = state.boards || [];
-  const board = boards.find(item => item.id === (page.dataset.rankingBoard || boards[0]?.id)) || boards[0];
+  const currentBoardId = page.dataset.rankingBoard || $("#periodFilter").value;
+  const board = boards.find(item => item.id === currentBoardId) || boards.find(item => item.id === defaultBoardId());
   if (!board) return false;
   page.dataset.rankingBoard = board.id;
   page.classList.remove("hidden");
@@ -597,7 +613,7 @@ function renderBoard() {
   const boards = selected && selected !== "all" ? state.boards.filter(board => board.id === selected) : state.boards;
   const products = boards.flatMap(board => (board.products || []).map(product => ({ ...product, boardId: board.id })));
   if (!products.length) { root.innerHTML = `<div class="empty">还没有可展示的产品。</div>`; return; }
-  const latestBoard = boards[0] || state.boards[0] || { products: [] };
+  const latestBoard = boards.find(board => board.id === defaultBoardId()) || boards[0];
   const query = $("#searchInput")?.value.trim().toLowerCase() || "";
   const selectedStatus = $("#statusFilter")?.value || "";
   const matchesDashboardFilters = product => {
@@ -620,8 +636,7 @@ function renderBoard() {
   const monthProducts = (latestBoard.products || []).filter(matchesDashboardFilters);
   const byNodeDate = (a, b) => String(b.latestNodeTime || b.createdAt || "").localeCompare(String(a.latestNodeTime || a.createdAt || ""));
   const monthRanking = monthProducts.filter(product => isRankingStatus(product.status)).sort(byNodeDate);
-  const now = new Date();
-  const dateText = now.toISOString().slice(0, 10);
+  const dateText = radarTime().slice(0, 10);
   const allPublished = products.filter(matchesDashboardFilters);
   const radarFilter = state.radarFilter;
   const visibleProducts = radarFilter === "重点"
@@ -736,7 +751,7 @@ function renderBoard() {
     alertPanel.querySelector(".radar-panel-head").insertAdjacentHTML("beforeend", `<button class="text-action" type="button" data-ip-action="toggle">${state.ipExpanded ? "收起" : "查看全部 →"}</button>`);
     alertPanel.insertAdjacentHTML("beforeend", ipList || `<div class="empty">本月暂无 IP 产品</div>`);
   }
-  $("#radarUpdatedAt").textContent = dateText;
+  $("#radarUpdatedAt").textContent = latestBoard.updatedAt ? radarTime(latestBoard.updatedAt) || "--" : "--";
   $("#radarDate").value = dateText;
 }
 
@@ -1004,7 +1019,12 @@ function wireEvents() {
     $("#adminPanel").setAttribute("aria-hidden", "true");
   });
 
-  $("#periodFilter").addEventListener("change", renderApp);
+  $("#periodFilter").addEventListener("change", () => {
+    const page = $("#productPage");
+    delete page.dataset.testingBoard;
+    delete page.dataset.rankingBoard;
+    renderApp();
+  });
   $("#statusFilter").addEventListener("change", renderApp);
   $("#searchInput").addEventListener("input", () => {
     renderApp();
@@ -1030,7 +1050,7 @@ function wireEvents() {
       if (target === "ranking" && button.dataset.radarFilter) {
         const selectedBoard = $("#periodFilter")?.value;
         const page = $("#productPage");
-        page.dataset.rankingBoard = selectedBoard && selectedBoard !== "all" ? selectedBoard : (state.boards[0]?.id || "");
+        page.dataset.rankingBoard = selectedBoard && selectedBoard !== "all" ? selectedBoard : defaultBoardId();
         page.dataset.rankingPlatform = button.dataset.radarFilter;
         setRankingRoute();
         renderApp();
